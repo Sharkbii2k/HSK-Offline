@@ -1,0 +1,965 @@
+{
+  "level": "HSK1",
+  "count": 19,
+  "lessons": [
+    {
+      "id": "read-hsk1-0001",
+      "level": "HSK1",
+      "title": "Bài đọc 001 · 爱 / 八 / 爸爸",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 1 / 19",
+      "hanzi": "今天我们一起读这一组词：爱、八、爸爸、杯子、北京、本、不客气、不。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: ài、bā、bàba、bēizi、Běijīng、běn、bú kèqi、bù. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 爱、八、爸爸、杯子、北京、本、不客气、不. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "yêu"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaning": "tám"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "meaning": "cha"
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "meaning": "cốc"
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "meaning": "Bắc Kinh"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaning": "gốc"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaning": "không có gì"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaning": "không"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0002",
+      "level": "HSK1",
+      "title": "Bài đọc 002 · 菜 / 茶 / 吃",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 2 / 19",
+      "hanzi": "今天我们一起读这一组词：菜、茶、吃、出租车、打电话、大、的、点。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: cài、chá、chī、chūzūchē、dǎ diànhuà、dà、de、diǎn. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 菜、茶、吃、出租车、打电话、大、的、点. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaning": "rau (LT:棵[ke1])"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaning": "trà"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "ăn"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "meaning": "taxi"
+        },
+        {
+          "hanzi": "打电话",
+          "pinyin": "dǎ diànhuà",
+          "meaning": "gọi điện thoại"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaning": "to"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaning": "của"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "meaning": "điểm"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0003",
+      "level": "HSK1",
+      "title": "Bài đọc 003 · 电脑 / 电视 / 电影",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 3 / 19",
+      "hanzi": "今天我们一起读这一组词：电脑、电视、电影、东西、都、读、对不起、多。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: diànnǎo、diànshì、diànyǐng、dōngxi、dōu、dú、duìbuqǐ、duō. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 电脑、电视、电影、东西、都、读、对不起、多. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "meaning": "máy tính"
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaning": "truyền hình"
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "meaning": "phim"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "đồ vật"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaning": "tất cả"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaning": "đọc ra"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaning": "Tôi xin lỗi"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning": "nhiều"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0004",
+      "level": "HSK1",
+      "title": "Bài đọc 004 · 多少 / 儿子 / 二",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 4 / 19",
+      "hanzi": "今天我们一起读这一组词：多少、儿子、二、饭馆、飞机、分钟、高兴、个。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: duōshao、érzi、èr、fànguǎn、fēijī、fēnzhōng、gāoxìng、gè. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 多少、儿子、二、饭馆、飞机、分钟、高兴、个. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaning": "bao nhiêu?"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "meaning": "con trai"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaning": "hai"
+        },
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn",
+          "meaning": "nhà hàng"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "meaning": "máy bay"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēnzhōng",
+          "meaning": "phút"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning": "vui"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0005",
+      "level": "HSK1",
+      "title": "Bài đọc 005 · 工作 / 狗 / 汉语",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 5 / 19",
+      "hanzi": "今天我们一起读这一组词：工作、狗、汉语、好、喝、和、很、后面。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: gōngzuò、gǒu、Hànyǔ、hǎo、hē、hé、hěn、hòumiàn. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 工作、狗、汉语、好、喝、和、很、后面. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "làm việc"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "meaning": "chó"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "meaning": "Ngôn ngữ tiếng Trung"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "tốt"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "uống"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaning": "biến thể cũ của 和[he2]"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaning": ""
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "meaning": "phía sau"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0006",
+      "level": "HSK1",
+      "title": "Bài đọc 006 · 回 / 会 / 火车站",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 6 / 19",
+      "hanzi": "今天我们一起读这一组词：回、会、火车站、几、家、叫、今天、九。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: huí、huì、huǒchēzhàn、jǐ、jiā、jiào、jīntiān、jiǔ. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 回、会、火车站、几、家、叫、今天、九. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "meaning": "xoay vòng"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaning": "có thể"
+        },
+        {
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "meaning": "nhà ga"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaning": "bao nhiêu"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning": "dùng trong 傢伙|家伙[jia1 huo5] và 傢俱|家俱[jia1 ju4]"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning": "kêu"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "hôm nay"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaning": "chín"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0007",
+      "level": "HSK1",
+      "title": "Bài đọc 007 · 开 / 看 / 看见",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 7 / 19",
+      "hanzi": "今天我们一起读这一组词：开、看、看见、块、来、老师、了、冷。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: kāi、kàn、kànjiàn、kuài、lái、lǎoshī、le、lěng. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 开、看、看见、块、来、老师、了、冷. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaning": "mở (ngoại động từ hoặc nội động từ)"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "nhìn"
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "nhìn thấy"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "meaning": "cục"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaning": "đến"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "meaning": "giáo viên"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaning": ""
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaning": "họ [Leng3]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0008",
+      "level": "HSK1",
+      "title": "Bài đọc 008 · 里 / 零 / 六",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 8 / 19",
+      "hanzi": "今天我们一起读这一组词：里、零、六、妈妈、吗、买、猫、没。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: lǐ、líng、liù、māma、ma、mǎi、māo、méi. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 里、零、六、妈妈、吗、买、猫、没. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "meaning": "biến thể của 裡|里[li3]"
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "meaning": "không"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaning": "sáu"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "meaning": "mẹ"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaning": ""
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaning": "mua"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "meaning": "mèo (LT: 隻|只[zhi1])"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaning": "chưa"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0009",
+      "level": "HSK1",
+      "title": "Bài đọc 009 · 没关系 / 米饭 / 明天",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 9 / 19",
+      "hanzi": "今天我们一起读这一组词：没关系、米饭、明天、名字、哪（哪儿）、那（那儿）、呢、能。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: méi guānxi、mǐfàn、míngtiān、míngzi、nǎ (nǎr)、nà (nàr)、ne、néng. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 没关系、米饭、明天、名字、哪（哪儿）、那（那儿）、呢、能. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaning": "không sao đâu"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "meaning": "đã nấu"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "ngày mai"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "meaning": "tên (của người hoặc vật)"
+        },
+        {
+          "hanzi": "哪（哪儿）",
+          "pinyin": "nǎ (nǎr)",
+          "meaning": "ở đâu?"
+        },
+        {
+          "hanzi": "那（那儿）",
+          "pinyin": "nà (nàr)",
+          "meaning": "ở đó"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "meaning": "họ [Neng2]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0010",
+      "level": "HSK1",
+      "title": "Bài đọc 010 · 你 / 年 / 女儿",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 10 / 19",
+      "hanzi": "今天我们一起读这一组词：你、年、女儿、朋友、漂亮、苹果、七、钱。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: nǐ、nián、nǚ'ér、péngyou、piàoliang、píngguǒ、qī、qián. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 你、年、女儿、朋友、漂亮、苹果、七、钱. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning": "bạn (ngôi thứ hai thông dụng, khác với kính trọng 您[nin2])"
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "meaning": "họ [Nian2]"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "meaning": "con gái"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "bạn"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "xinh đẹp"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "meaning": "quả táo"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "meaning": "bảy"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "meaning": "họ [Qian2]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0011",
+      "level": "HSK1",
+      "title": "Bài đọc 011 · 前面 / 请 / 去",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 11 / 19",
+      "hanzi": "今天我们一起读这一组词：前面、请、去、热、人、认识、日、三。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: qiánmiàn、qǐng、qù、rè、rén、rènshi、rì、sān. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 前面、请、去、热、人、认识、日、三. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "meaning": "phía trước"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "meaning": "mời"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaning": "đi"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning": "hâm nóng"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaning": "người"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaning": "biết"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "meaning": "viết tắt của 日本[Ri4 ben3], Nhật Bản"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "meaning": "họ [San1]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0012",
+      "level": "HSK1",
+      "title": "Bài đọc 012 · 商店 / 上 / 上午",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 12 / 19",
+      "hanzi": "今天我们一起读这一组词：商店、上、上午、少、谁、什么、十、时候。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: shāngdiàn、shàng、shàngwǔ、shǎo、shéi、shénme、shí、shíhou. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 商店、上、上午、少、谁、什么、十、时候. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaning": "cửa hàng"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "meaning": "trên"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "meaning": "buổi sáng"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning": "ít"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaning": "ai"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaning": "gì?"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaning": "mười"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "meaning": "thời gian"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0013",
+      "level": "HSK1",
+      "title": "Bài đọc 013 · 是 / 书 / 水",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 13 / 19",
+      "hanzi": "今天我们一起读这一组词：是、书、水、水果、睡觉、说话、四、岁。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: shì、shū、shuǐ、shuǐguǒ、shuìjiào、shuōhuà、sì、suì. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 是、书、水、水果、睡觉、说话、四、岁. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning": "là (chỉ theo sau bởi danh từ)"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaning": "viết tắt của 書經|书经[Shu1 jing1]"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaning": "họ [Shui3]"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "meaning": "trái cây"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaning": "đi ngủ"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "meaning": "nói"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaning": "bốn"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaning": "biến thể của 歲|岁[sui4]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0014",
+      "level": "HSK1",
+      "title": "Bài đọc 014 · 他 / 她 / 太",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 14 / 19",
+      "hanzi": "今天我们一起读这一组词：他、她、太、天气、听、同学、喂、我。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: tā、tā、tài、tiānqì、tīng、tóngxué、wèi、wǒ. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 他、她、太、天气、听、同学、喂、我. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaning": "anh ấy"
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "meaning": "cô ấy"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaning": "cao nhất"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "meaning": "thời tiết"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaning": "nghe"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaning": "học cùng trường"
+        },
+        {
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "meaning": "này"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning": "tôi"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0015",
+      "level": "HSK1",
+      "title": "Bài đọc 015 · 我们 / 五 / 喜欢",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 15 / 19",
+      "hanzi": "今天我们一起读这一组词：我们、五、喜欢、下、下午、下雨、先生、现在。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: wǒmen、wǔ、xǐhuan、xià、xiàwǔ、xià yǔ、xiānsheng、xiànzài. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 我们、五、喜欢、下、下午、下雨、先生、现在. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "meaning": "chúng tôi"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaning": "năm"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning": "thích"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "meaning": "xuống"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "meaning": "buổi chiều"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaning": "trời mưa"
+        },
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "meaning": "giáo viên"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "meaning": "bây giờ"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0016",
+      "level": "HSK1",
+      "title": "Bài đọc 016 · 想 / 小 / 小姐",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 16 / 19",
+      "hanzi": "今天我们一起读这一组词：想、小、小姐、些、写、谢谢、星期、学生。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: xiǎng、xiǎo、xiǎojiě、xiē、xiě、xièxie、xīngqī、xuésheng. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 想、小、小姐、些、写、谢谢、星期、学生. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaning": "nghĩ (về)"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning": "nhỏ"
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "meaning": "cô gái"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "meaning": "lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaning": "viết"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "cảm ơn"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "meaning": "tuần"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "meaning": "học sinh"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0017",
+      "level": "HSK1",
+      "title": "Bài đọc 017 · 学习 / 学校 / 一",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 17 / 19",
+      "hanzi": "今天我们一起读这一组词：学习、学校、一、衣服、医生、医院、椅子、有。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: xuéxí、xuéxiào、yī、yīfu、yīshēng、yīyuàn、yǐzi、yǒu. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 学习、学校、一、衣服、医生、医院、椅子、有. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "học"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "meaning": "trường học"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaning": "một"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "quần áo"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "bác sĩ"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "meaning": "bệnh viện"
+        },
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "ghế"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaning": "có"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0018",
+      "level": "HSK1",
+      "title": "Bài đọc 018 · 月 / 在 / 再见",
+      "meta": "HSK1 · 8 từ trọng tâm · Bài 18 / 19",
+      "hanzi": "今天我们一起读这一组词：月、在、再见、怎么、怎么样、这（这儿）、中国、中午。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: yuè、zài、zàijiàn、zěnme、zěnmeyàng、zhè (zhèr)、Zhōngguó、zhōngwǔ. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 月、在、再见、怎么、怎么样、这（这儿）、中国、中午. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaning": "mặt trăng"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaning": "tồn tại"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "meaning": "tạm biệt"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaning": "như thế nào?"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "meaning": "như thế nào?"
+        },
+        {
+          "hanzi": "这（这儿）",
+          "pinyin": "zhè (zhèr)",
+          "meaning": "ở đây"
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "meaning": "Trung Quốc"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "meaning": "buổi trưa"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk1-0019",
+      "level": "HSK1",
+      "title": "Bài đọc 019 · 住 / 桌子 / 字",
+      "meta": "HSK1 · 6 từ trọng tâm · Bài 19 / 19",
+      "hanzi": "今天我们一起读这一组词：住、桌子、字、昨天、坐、做。先看汉字，再跟着拼音慢慢读。如果有不熟的词，可以多听几遍。读完以后，再把这些词大声念一遍。每天这样练习，你会越来越熟。",
+      "pinyin": "Jīntiān wǒmen yìqǐ dú zhè yí zǔ cí: zhù、zhuōzi、zì、zuótiān、zuò、zuò. Xiān kàn Hànzì, zài gēnzhe pīnyīn mànmàn dú. Rúguǒ yǒu bú shú de cí, kěyǐ duō tīng jǐ biàn. Dú wán yǐhòu, zài bǎ zhèxiē cí dàshēng niàn yí biàn. Měitiān zhèyàng liànxí, nǐ huì yuèláiyuè shú.",
+      "meaning": "Hôm nay chúng ta cùng đọc nhóm từ này: 住、桌子、字、昨天、坐、做. Hãy nhìn Hán tự trước, rồi chậm rãi đọc theo pinyin. Nếu có từ chưa quen, bạn có thể nghe lại vài lần. Đọc xong, hãy đọc to lại cả nhóm thêm một lượt. Luyện như vậy mỗi ngày, bạn sẽ quen mặt chữ nhanh hơn.",
+      "focusWords": [
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaning": "sống"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "bàn"
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaning": "chữ"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning": "hôm qua"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaning": "họ [Zuo4]"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaning": "làm"
+        }
+      ]
+    }
+  ]
+}

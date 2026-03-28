@@ -1,0 +1,121 @@
+[
+  {
+    "id": "human-boy-blue",
+    "name": "Human Boy Blue",
+    "type": "human",
+    "gender": "male",
+    "src": "assets/avatars/human-boy-blue.svg"
+  },
+  {
+    "id": "human-boy-green",
+    "name": "Human Boy Green",
+    "type": "human",
+    "gender": "male",
+    "src": "assets/avatars/human-boy-green.svg"
+  },
+  {
+    "id": "human-girl-pink",
+    "name": "Human Girl Pink",
+    "type": "human",
+    "gender": "female",
+    "src": "assets/avatars/human-girl-pink.svg"
+  },
+  {
+    "id": "human-girl-amber",
+    "name": "Human Girl Amber",
+    "type": "human",
+    "gender": "female",
+    "src": "assets/avatars/human-girl-amber.svg"
+  },
+  {
+    "id": "human-neutral-lilac",
+    "name": "Human Neutral Lilac",
+    "type": "human",
+    "gender": "lgbt",
+    "src": "assets/avatars/human-neutral-lilac.svg"
+  },
+  {
+    "id": "human-neutral-mint",
+    "name": "Human Neutral Mint",
+    "type": "human",
+    "gender": "lgbt",
+    "src": "assets/avatars/human-neutral-mint.svg"
+  },
+  {
+    "id": "human-boy-red",
+    "name": "Human Boy Red",
+    "type": "human",
+    "gender": "male",
+    "src": "assets/avatars/human-boy-red.svg"
+  },
+  {
+    "id": "human-girl-sky",
+    "name": "Human Girl Sky",
+    "type": "human",
+    "gender": "female",
+    "src": "assets/avatars/human-girl-sky.svg"
+  },
+  {
+    "id": "human-neutral-gold",
+    "name": "Human Neutral Gold",
+    "type": "human",
+    "gender": "lgbt",
+    "src": "assets/avatars/human-neutral-gold.svg"
+  },
+  {
+    "id": "animal-cat-cream",
+    "name": "Mèo kem",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-cat-cream.svg"
+  },
+  {
+    "id": "animal-cat-gray",
+    "name": "Mèo xám",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-cat-gray.svg"
+  },
+  {
+    "id": "animal-bunny-pink",
+    "name": "Thỏ hồng",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-bunny-pink.svg"
+  },
+  {
+    "id": "animal-bunny-lavender",
+    "name": "Thỏ tím",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-bunny-lavender.svg"
+  },
+  {
+    "id": "animal-fox-orange",
+    "name": "Cáo cam",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-fox-orange.svg"
+  },
+  {
+    "id": "animal-panda",
+    "name": "Gấu trúc",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-panda.svg"
+  },
+  {
+    "id": "animal-mint-cat",
+    "name": "Mèo mint",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-mint-cat.svg"
+  },
+  {
+    "id": "animal-sky-bunny",
+    "name": "Thỏ xanh",
+    "type": "animal",
+    "gender": "Không phân loại",
+    "src": "assets/avatars/animal-sky-bunny.svg"
+  }
+]

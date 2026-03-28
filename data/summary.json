@@ -1,0 +1,81 @@
+{
+  "generatedBy": "scripts/build_course_content.py",
+  "speaking": [
+    {
+      "level": "HSK1",
+      "count": 150
+    },
+    {
+      "level": "HSK2",
+      "count": 300
+    },
+    {
+      "level": "HSK3",
+      "count": 600
+    },
+    {
+      "level": "HSK4",
+      "count": 1200
+    },
+    {
+      "level": "HSK5",
+      "count": 2500
+    },
+    {
+      "level": "HSK6",
+      "count": 5000
+    }
+  ],
+  "reading": [
+    {
+      "level": "HSK1",
+      "count": 19
+    },
+    {
+      "level": "HSK2",
+      "count": 30
+    },
+    {
+      "level": "HSK3",
+      "count": 50
+    },
+    {
+      "level": "HSK4",
+      "count": 86
+    },
+    {
+      "level": "HSK5",
+      "count": 157
+    },
+    {
+      "level": "HSK6",
+      "count": 278
+    }
+  ],
+  "writing": [
+    {
+      "level": "HSK1",
+      "count": 150
+    },
+    {
+      "level": "HSK2",
+      "count": 300
+    },
+    {
+      "level": "HSK3",
+      "count": 600
+    },
+    {
+      "level": "HSK4",
+      "count": 1200
+    },
+    {
+      "level": "HSK5",
+      "count": 2500
+    },
+    {
+      "level": "HSK6",
+      "count": 5000
+    }
+  ]
+}

@@ -1,0 +1,1836 @@
+{
+  "level": "HSK2",
+  "count": 30,
+  "lessons": [
+    {
+      "id": "read-hsk2-0001",
+      "level": "HSK2",
+      "title": "Bài đọc 001 · 爱 / 八 / 爸爸",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 1 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：爱、八、爸爸、吧、白、百、帮助、报纸、杯子、北京。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: ài、bā、bàba、ba、bái、bǎi、bāngzhù、bàozhǐ、bēizi、Běijīng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 爱、八、爸爸、吧、白、百、帮助、报纸、杯子、北京. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaning": "yêu"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaning": "tám"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "meaning": "cha"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "meaning": ""
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "meaning": "họ [Bai2]"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "meaning": "họ [Bai3]"
+        },
+        {
+          "hanzi": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "sự giúp đỡ"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "meaning": "báo"
+        },
+        {
+          "hanzi": "杯子",
+          "pinyin": "bēizi",
+          "meaning": "cốc"
+        },
+        {
+          "hanzi": "北京",
+          "pinyin": "Běijīng",
+          "meaning": "Bắc Kinh"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0002",
+      "level": "HSK2",
+      "title": "Bài đọc 002 · 本 / 比 / 别",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 2 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：本、比、别、不客气、不、菜、茶、长、唱歌、吃。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: běn、bǐ、bié、bú kèqi、bù、cài、chá、cháng、chànggē、chī. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 本、比、别、不客气、不、菜、茶、长、唱歌、吃. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaning": "gốc"
+        },
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaning": "Bỉ"
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "bié",
+          "meaning": "họ [Bie2]"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaning": "không có gì"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaning": "không"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaning": "rau (LT:棵[ke1])"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaning": "trà"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "meaning": "chiều dài"
+        },
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "meaning": "hát một bài hát"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaning": "ăn"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0003",
+      "level": "HSK2",
+      "title": "Bài đọc 003 · 出 / 出租车 / 穿",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 3 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：出、出租车、穿、船、次、从、错、打电话、打篮球、大。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: chū、chūzūchē、chuān、chuán、cì、cóng、cuò、dǎ diànhuà、dǎ lánqiú、dà. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 出、出租车、穿、船、次、从、错、打电话、打篮球、大. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "出",
+          "pinyin": "chū",
+          "meaning": "đi ra"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "meaning": "taxi"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "meaning": "mặc"
+        },
+        {
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "meaning": "biến thể của 船[chuan2]"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "meaning": "tiếp theo"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaning": "biến thể của 從|从[cong2]"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "meaning": "họ [Cuo4]"
+        },
+        {
+          "hanzi": "打电话",
+          "pinyin": "dǎ diànhuà",
+          "meaning": "gọi điện thoại"
+        },
+        {
+          "hanzi": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "meaning": "play basketball"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaning": "to"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0004",
+      "level": "HSK2",
+      "title": "Bài đọc 004 · 大家 / 但是 / 到",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 4 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：大家、但是、到、的、得、等、弟弟、第一、点、电脑。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: dàjiā、dànshì、dào、de、de、děng、dìdi、dì-yī、diǎn、diànnǎo. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 大家、但是、到、的、得、等、弟弟、第一、点、电脑. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "mọi người"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "meaning": "nhưng"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "meaning": "đến"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaning": "của"
+        },
+        {
+          "hanzi": "得",
+          "pinyin": "de",
+          "meaning": "trợ từ kết cấu: dùng sau động từ (hoặc tính từ làm động từ chính), liên kết với cụm sau chỉ kết quả, mức độ, khả năng, v.v."
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaning": "đợi"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dìdi",
+          "meaning": "em trai"
+        },
+        {
+          "hanzi": "第一",
+          "pinyin": "dì-yī",
+          "meaning": "đầu tiên"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "meaning": "điểm"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "meaning": "máy tính"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0005",
+      "level": "HSK2",
+      "title": "Bài đọc 005 · 电视 / 电影 / 东西",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 5 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：电视、电影、东西、懂、都、读、对、对不起、多、多少。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: diànshì、diànyǐng、dōngxi、dǒng、dōu、dú、duì、duìbuqǐ、duō、duōshao. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 电视、电影、东西、懂、都、读、对、对不起、多、多少. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaning": "truyền hình"
+        },
+        {
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "meaning": "phim"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "đồ vật"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "meaning": "hiểu"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaning": "tất cả"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaning": "đọc ra"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaning": "đúng"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaning": "Tôi xin lỗi"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaning": "nhiều"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaning": "bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0006",
+      "level": "HSK2",
+      "title": "Bài đọc 006 · 儿子 / 二 / 饭馆",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 6 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：儿子、二、饭馆、房间、非常、飞机、分钟、服务员、高、高兴。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: érzi、èr、fànguǎn、fángjiān、fēicháng、fēijī、fēnzhōng、fúwùyuán、gāo、gāoxìng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 儿子、二、饭馆、房间、非常、飞机、分钟、服务员、高、高兴. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "meaning": "con trai"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaning": "hai"
+        },
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn",
+          "meaning": "nhà hàng"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "phòng"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "meaning": "rất"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "meaning": "máy bay"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēnzhōng",
+          "meaning": "phút"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "meaning": "bồi bàn"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaning": "họ [Gao1]"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning": "vui"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0007",
+      "level": "HSK2",
+      "title": "Bài đọc 007 · 告诉 / 哥哥 / 个",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 7 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：告诉、哥哥、个、给、公共汽车、公斤、公司、工作、狗、贵。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: gàosu、gēge、gè、gěi、gōnggòngqìchē、gōngjīn、gōngsī、gōngzuò、gǒu、guì. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 告诉、哥哥、个、给、公共汽车、公斤、公司、工作、狗、贵. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "meaning": "nói"
+        },
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "meaning": "anh trai"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaning": ""
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaning": "cho"
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòngqìchē",
+          "meaning": "xe buýt"
+        },
+        {
+          "hanzi": "公斤",
+          "pinyin": "gōngjīn",
+          "meaning": "kilôgam (kg)"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "meaning": "công ty"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "làm việc"
+        },
+        {
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "meaning": "chó"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaning": "đắt"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0008",
+      "level": "HSK2",
+      "title": "Bài đọc 008 · 过 / 还 / 孩子",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 8 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：过、还、孩子、汉语、好、好吃、号、喝、和、黑。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: guo、hái、háizi、Hànyǔ、hǎo、hǎochī、hào、hē、hé、hēi. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 过、还、孩子、汉语、好、好吃、号、喝、和、黑. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "过",
+          "pinyin": "guo",
+          "meaning": ""
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaning": "vẫn"
+        },
+        {
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "meaning": "trẻ em"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "meaning": "Ngôn ngữ tiếng Trung"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaning": "tốt"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "meaning": "ngon"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "meaning": "số thứ tự"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaning": "uống"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaning": "biến thể cũ của 和[he2]"
+        },
+        {
+          "hanzi": "黑",
+          "pinyin": "hēi",
+          "meaning": "viết tắt của tỉnh Hắc Long Giang 黑龍江|黑龙江[Hei1 long2 jiang1]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0009",
+      "level": "HSK2",
+      "title": "Bài đọc 009 · 很 / 红 / 后面",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 9 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：很、红、后面、欢迎、回、回答、会、火车站、机场、鸡蛋。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: hěn、hóng、hòumiàn、huānyíng、huí、huídá、huì、huǒchēzhàn、jīchǎng、jīdàn. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 很、红、后面、欢迎、回、回答、会、火车站、机场、鸡蛋. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaning": ""
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaning": "họ [Hong2]"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "meaning": "phía sau"
+        },
+        {
+          "hanzi": "欢迎",
+          "pinyin": "huānyíng",
+          "meaning": "chào đón"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "meaning": "xoay vòng"
+        },
+        {
+          "hanzi": "回答",
+          "pinyin": "huídá",
+          "meaning": "trả lời"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaning": "có thể"
+        },
+        {
+          "hanzi": "火车站",
+          "pinyin": "huǒchēzhàn",
+          "meaning": "nhà ga"
+        },
+        {
+          "hanzi": "机场",
+          "pinyin": "jīchǎng",
+          "meaning": "sân bay"
+        },
+        {
+          "hanzi": "鸡蛋",
+          "pinyin": "jīdàn",
+          "meaning": "trứng (gà)"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0010",
+      "level": "HSK2",
+      "title": "Bài đọc 010 · 几 / 家 / 件",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 10 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：几、家、件、叫、教室、姐姐、介绍、今天、进、近。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: jǐ、jiā、jiàn、jiào、jiàoshì、jiějie、jièshào、jīntiān、jìn、jìn. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 几、家、件、叫、教室、姐姐、介绍、今天、进、近. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaning": "bao nhiêu"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaning": "dùng trong 傢伙|家伙[jia1 huo5] và 傢俱|家俱[jia1 ju4]"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "meaning": "món"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaning": "kêu"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "meaning": "phòng học"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "meaning": "chị gái"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "meaning": "giới thiệu (ai với ai)"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "hôm nay"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "meaning": "tiến lên"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "meaning": "gần"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0011",
+      "level": "HSK2",
+      "title": "Bài đọc 011 · 九 / 就 / 觉得",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 11 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：九、就、觉得、咖啡、开、开始、看、看见、考试、可能。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: jiǔ、jiù、juéde、kāfēi、kāi、kāishǐ、kàn、kànjiàn、kǎoshì、kěnéng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 九、就、觉得、咖啡、开、开始、看、看见、考试、可能. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaning": "chín"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "meaning": "trong trường hợp đó"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "meaning": "nghĩ rằng ..."
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "meaning": "cà phê (từ mượn)"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaning": "mở (ngoại động từ hoặc nội động từ)"
+        },
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "meaning": "bắt đầu"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaning": "nhìn"
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "nhìn thấy"
+        },
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "meaning": "dự thi"
+        },
+        {
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "meaning": "có thể (xảy ra)"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0012",
+      "level": "HSK2",
+      "title": "Bài đọc 012 · 可以 / 课 / 块",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 12 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：可以、课、块、快、快乐、来、老师、了、累、冷。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: kěyǐ、kè、kuài、kuài、kuàilè、lái、lǎoshī、le、lèi、lěng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 可以、课、块、快、快乐、来、老师、了、累、冷. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "có thể"
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "meaning": "môn học"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "meaning": "cục"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "meaning": "nhanh"
+        },
+        {
+          "hanzi": "快乐",
+          "pinyin": "kuàilè",
+          "meaning": "vui vẻ"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaning": "đến"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "meaning": "giáo viên"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaning": ""
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "meaning": "mệt"
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaning": "họ [Leng3]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0013",
+      "level": "HSK2",
+      "title": "Bài đọc 013 · 离 / 里 / 两",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 13 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：离、里、两、零、六、路、旅游、妈妈、吗、买。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: lí、lǐ、liǎng、líng、liù、lù、lǚyóu、māma、ma、mǎi. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 离、里、两、零、六、路、旅游、妈妈、吗、买. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaning": "họ [Li2]"
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "lǐ",
+          "meaning": "biến thể của 裡|里[li3]"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "meaning": "hai"
+        },
+        {
+          "hanzi": "零",
+          "pinyin": "líng",
+          "meaning": "không"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "meaning": "sáu"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "meaning": "họ [Lu4]"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "meaning": "chuyến đi"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "meaning": "mẹ"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaning": ""
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaning": "mua"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0014",
+      "level": "HSK2",
+      "title": "Bài đọc 014 · 卖 / 慢 / 忙",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 14 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：卖、慢、忙、猫、没、没关系、每、妹妹、门、米饭。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: mài、màn、máng、māo、méi、méi guānxi、měi、mèimei、mén、mǐfàn. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 卖、慢、忙、猫、没、没关系、每、妹妹、门、米饭. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "meaning": "bán"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "meaning": "chậm"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaning": "bận"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "meaning": "mèo (LT: 隻|只[zhi1])"
+        },
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaning": "chưa"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaning": "không sao đâu"
+        },
+        {
+          "hanzi": "每",
+          "pinyin": "měi",
+          "meaning": "mỗi"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "em gái"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "meaning": "họ [Men2]"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "meaning": "đã nấu"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0015",
+      "level": "HSK2",
+      "title": "Bài đọc 015 · 明天 / 名字 / 哪（哪儿）",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 15 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：明天、名字、哪（哪儿）、那（那儿）、男人、呢、能、你、年、您。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: míngtiān、míngzi、nǎ (nǎr)、nà (nàr)、nánrén、ne、néng、nǐ、nián、nín. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 明天、名字、哪（哪儿）、那（那儿）、男人、呢、能、你、年、您. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "ngày mai"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "meaning": "tên (của người hoặc vật)"
+        },
+        {
+          "hanzi": "哪（哪儿）",
+          "pinyin": "nǎ (nǎr)",
+          "meaning": "ở đâu?"
+        },
+        {
+          "hanzi": "那（那儿）",
+          "pinyin": "nà (nàr)",
+          "meaning": "ở đó"
+        },
+        {
+          "hanzi": "男人",
+          "pinyin": "nánrén",
+          "meaning": "một người đàn ông"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "meaning": "họ [Neng2]"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaning": "bạn (ngôi thứ hai thông dụng, khác với kính trọng 您[nin2])"
+        },
+        {
+          "hanzi": "年",
+          "pinyin": "nián",
+          "meaning": "họ [Nian2]"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "meaning": "bạn (kính trọng"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0016",
+      "level": "HSK2",
+      "title": "Bài đọc 016 · 牛奶 / 女儿 / 女人",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 16 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：牛奶、女儿、女人、旁边、跑步、朋友、便宜、票、漂亮、苹果。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: niúnǎi、nǚ'ér、nǚrén、pángbiān、pǎobù、péngyou、piányi、piào、piàoliang、píngguǒ. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 牛奶、女儿、女人、旁边、跑步、朋友、便宜、票、漂亮、苹果. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "meaning": "sữa bò"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "meaning": "con gái"
+        },
+        {
+          "hanzi": "女人",
+          "pinyin": "nǚrén",
+          "meaning": "phụ nữ"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "meaning": "bên"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "meaning": "chạy"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "bạn"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "meaning": "rẻ"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "meaning": "vé"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "xinh đẹp"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "meaning": "quả táo"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0017",
+      "level": "HSK2",
+      "title": "Bài đọc 017 · 七 / 妻子 / 起床",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 17 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：七、妻子、起床、千、钱、前面、晴、请、去、去年。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: qī、qīzi、qǐchuáng、qiān、qián、qiánmiàn、qíng、qǐng、qù、qùnián. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 七、妻子、起床、千、钱、前面、晴、请、去、去年. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "meaning": "bảy"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "meaning": "vợ"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐchuáng",
+          "meaning": "thức dậy"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān",
+          "meaning": "một nghìn"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "meaning": "họ [Qian2]"
+        },
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "meaning": "phía trước"
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "meaning": "trời quang"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "meaning": "mời"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaning": "đi"
+        },
+        {
+          "hanzi": "去年",
+          "pinyin": "qùnián",
+          "meaning": "năm ngoái"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0018",
+      "level": "HSK2",
+      "title": "Bài đọc 018 · 让 / 热 / 人",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 18 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：让、热、人、认识、日、三、商店、上、上班、上午。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: ràng、rè、rén、rènshi、rì、sān、shāngdiàn、shàng、shàngbān、shàngwǔ. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 让、热、人、认识、日、三、商店、上、上班、上午. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "让",
+          "pinyin": "ràng",
+          "meaning": "nhường"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaning": "hâm nóng"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaning": "người"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaning": "biết"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "meaning": "viết tắt của 日本[Ri4 ben3], Nhật Bản"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "meaning": "họ [San1]"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaning": "cửa hàng"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "meaning": "trên"
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "meaning": "đi làm"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ",
+          "meaning": "buổi sáng"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0019",
+      "level": "HSK2",
+      "title": "Bài đọc 019 · 少 / 谁 / 身体",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 19 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：少、谁、身体、什么、生病、生日、十、时候、时间、是。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: shǎo、shéi、shēntǐ、shénme、shēngbìng、shēngrì、shí、shíhou、shíjiān、shì. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 少、谁、身体、什么、生病、生日、十、时候、时间、是. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaning": "ít"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaning": "ai"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ",
+          "meaning": "cơ thể"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaning": "gì?"
+        },
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "meaning": "bị ốm"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "meaning": "sinh nhật"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí",
+          "meaning": "mười"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "meaning": "thời gian"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "meaning": "thời gian"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaning": "là (chỉ theo sau bởi danh từ)"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0020",
+      "level": "HSK2",
+      "title": "Bài đọc 020 · 事情 / 手表 / 手机",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 20 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：事情、手表、手机、书、水、水果、睡觉、说话、四、送。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: shìqing、shǒubiǎo、shǒujī、shū、shuǐ、shuǐguǒ、shuìjiào、shuōhuà、sì、sòng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 事情、手表、手机、书、水、水果、睡觉、说话、四、送. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "meaning": "sự việc"
+        },
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "meaning": "đồng hồ đeo tay"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "meaning": "điện thoại di động"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaning": "viết tắt của 書經|书经[Shu1 jing1]"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaning": "họ [Shui3]"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐguǒ",
+          "meaning": "trái cây"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaning": "đi ngủ"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "meaning": "nói"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "meaning": "bốn"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "meaning": "gửi"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0021",
+      "level": "HSK2",
+      "title": "Bài đọc 021 · 岁 / 所以 / 他",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 21 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：岁、所以、他、她、它、太、踢足球、题、天气、跳舞。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: suì、suǒyǐ、tā、tā、tā、tài、tī zúqiú、tí、tiānqì、tiàowǔ. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 岁、所以、他、她、它、太、踢足球、题、天气、跳舞. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaning": "biến thể của 歲|岁[sui4]"
+        },
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "meaning": "vì vậy"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaning": "anh ấy"
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā",
+          "meaning": "cô ấy"
+        },
+        {
+          "hanzi": "它",
+          "pinyin": "tā",
+          "meaning": "nó"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaning": "cao nhất"
+        },
+        {
+          "hanzi": "踢足球",
+          "pinyin": "tī zúqiú",
+          "meaning": ""
+        },
+        {
+          "hanzi": "题",
+          "pinyin": "tí",
+          "meaning": "họ [Ti2]"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "meaning": "thời tiết"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaning": "nhảy múa"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0022",
+      "level": "HSK2",
+      "title": "Bài đọc 022 · 听 / 同学 / 外",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 22 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：听、同学、外、完、玩、晚上、喂、为什么、问、问题。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: tīng、tóngxué、wài、wán、wán、wǎnshang、wèi、wèi shénme、wèn、wèntí. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 听、同学、外、完、玩、晚上、喂、为什么、问、问题. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaning": "nghe"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaning": "học cùng trường"
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "meaning": "bên ngoài"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "meaning": "hoàn thành"
+        },
+        {
+          "hanzi": "玩",
+          "pinyin": "wán",
+          "meaning": "chơi"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "buổi tối"
+        },
+        {
+          "hanzi": "喂",
+          "pinyin": "wèi",
+          "meaning": "này"
+        },
+        {
+          "hanzi": "为什么",
+          "pinyin": "wèi shénme",
+          "meaning": "tại sao?"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaning": "hỏi"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "meaning": "câu hỏi"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0023",
+      "level": "HSK2",
+      "title": "Bài đọc 023 · 我 / 我们 / 五",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 23 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：我、我们、五、西瓜、希望、洗、喜欢、下、下午、下雨。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: wǒ、wǒmen、wǔ、xīguā、xīwàng、xǐ、xǐhuan、xià、xiàwǔ、xià yǔ. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 我、我们、五、西瓜、希望、洗、喜欢、下、下午、下雨. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaning": "tôi"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen",
+          "meaning": "chúng tôi"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "meaning": "năm"
+        },
+        {
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "meaning": "dưa hấu"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "meaning": "hy vọng"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "meaning": "rửa"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning": "thích"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "meaning": "xuống"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "meaning": "buổi chiều"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaning": "trời mưa"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0024",
+      "level": "HSK2",
+      "title": "Bài đọc 024 · 先生 / 现在 / 想",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 24 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：先生、现在、想、向、小、小姐、小时、笑、些、写。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: xiānsheng、xiànzài、xiǎng、xiàng、xiǎo、xiǎojiě、xiǎoshí、xiào、xiē、xiě. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 先生、现在、想、向、小、小姐、小时、笑、些、写. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "先生",
+          "pinyin": "xiānsheng",
+          "meaning": "giáo viên"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "meaning": "bây giờ"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaning": "nghĩ (về)"
+        },
+        {
+          "hanzi": "向",
+          "pinyin": "xiàng",
+          "meaning": "họ [Xiang4]"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaning": "nhỏ"
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě",
+          "meaning": "cô gái"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "meaning": "giờ"
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "meaning": "biến thể cũ của 笑[xiao4]"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "meaning": "lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaning": "viết"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0025",
+      "level": "HSK2",
+      "title": "Bài đọc 025 · 谢谢 / 新 / 星期",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 25 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：谢谢、新、星期、姓、休息、学生、学习、学校、雪、颜色。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: xièxie、xīn、xīngqī、xìng、xiūxi、xuésheng、xuéxí、xuéxiào、xuě、yánsè. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 谢谢、新、星期、姓、休息、学生、学习、学校、雪、颜色. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "cảm ơn"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "meaning": "viết tắt của Tân Cương 新疆[Xin1jiang1]"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "meaning": "tuần"
+        },
+        {
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "meaning": "họ"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "meaning": "nghỉ"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng",
+          "meaning": "học sinh"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "học"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "meaning": "trường học"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaning": "họ [Xue3]"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "meaning": "màu sắc"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0026",
+      "level": "HSK2",
+      "title": "Bài đọc 026 · 眼睛 / 羊肉 / 药",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 26 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：眼睛、羊肉、药、要、也、一、衣服、医生、医院、已经。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: yǎnjing、yángròu、yào、yào、yě、yī、yīfu、yīshēng、yīyuàn、yǐjīng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 眼睛、羊肉、药、要、也、一、衣服、医生、医院、已经. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎnjing",
+          "meaning": "mắt"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yángròu",
+          "meaning": "thịt cừu"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "meaning": "lá của cây diên vĩ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "meaning": "muốn"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaning": "họ [Ye3]"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "meaning": "một"
+        },
+        {
+          "hanzi": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "quần áo"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "bác sĩ"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn",
+          "meaning": "bệnh viện"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "meaning": "đã"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0027",
+      "level": "HSK2",
+      "title": "Bài đọc 027 · 椅子 / 一起 / 意思",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 27 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：椅子、一起、意思、阴、因为、游泳、有、右边、鱼、元。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: yǐzi、yìqǐ、yìsi、yīn、yīnwèi、yóuyǒng、yǒu、yòubian、yú、yuán. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 椅子、一起、意思、阴、因为、游泳、有、右边、鱼、元. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "ghế"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "ở cùng một nơi"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "meaning": "ý tưởng"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "meaning": "họ [Yin1]"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "meaning": "bởi vì"
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "meaning": "bơi lội"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaning": "có"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "meaning": "bên phải"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "meaning": "họ [Yu2]"
+        },
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "meaning": "họ [Yuan2]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0028",
+      "level": "HSK2",
+      "title": "Bài đọc 028 · 远 / 月 / 运动",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 28 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：远、月、运动、在、再、再见、早上、怎么、怎么样、张。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: yuǎn、yuè、yùndòng、zài、zài、zàijiàn、zǎoshang、zěnme、zěnmeyàng、zhāng. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 远、月、运动、在、再、再见、早上、怎么、怎么样、张. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "meaning": "xa"
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaning": "mặt trăng"
+        },
+        {
+          "hanzi": "运动",
+          "pinyin": "yùndòng",
+          "meaning": "di chuyển"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaning": "tồn tại"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaning": "lại"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "meaning": "tạm biệt"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang",
+          "meaning": "buổi sáng sớm"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaning": "như thế nào?"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "meaning": "như thế nào?"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "meaning": "họ [Zhang1]"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0029",
+      "level": "HSK2",
+      "title": "Bài đọc 029 · 丈夫 / 找 / 这（这儿）",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 29 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：丈夫、找、这（这儿）、着、真、正在、知道、中国、中午、住。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: zhàngfu、zhǎo、zhè (zhèr)、zhe、zhēn、zhèngzài、zhīdào、Zhōngguó、zhōngwǔ、zhù. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 丈夫、找、这（这儿）、着、真、正在、知道、中国、中午、住. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaning": "chồng"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaning": "cố gắng tìm"
+        },
+        {
+          "hanzi": "这（这儿）",
+          "pinyin": "zhè (zhèr)",
+          "meaning": "ở đây"
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "meaning": "trợ từ thể hiện hành động đang diễn ra hoặc trạng thái đang tiếp diễn"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "meaning": "thật"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "meaning": "đang ở (thời điểm đó)"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "biết"
+        },
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "meaning": "Trung Quốc"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "meaning": "buổi trưa"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaning": "sống"
+        }
+      ]
+    },
+    {
+      "id": "read-hsk2-0030",
+      "level": "HSK2",
+      "title": "Bài đọc 030 · 准备 / 桌子 / 字",
+      "meta": "HSK2 · 10 từ trọng tâm · Bài 30 / 30",
+      "hanzi": "今天的阅读练习会先带你看这组词：准备、桌子、字、自行车、走、最、昨天、左边、坐、做。先把汉字整体看一遍，再按照拼音跟读。如果你已经认识其中几个词，就试着不用提示直接读出来。读完以后，看看你能不能马上想起它们的大概意思。每天做一点点这样的练习，阅读速度会慢慢提高。",
+      "pinyin": "Jīntiān de yuèdú liànxí huì xiān dài nǐ kàn zhè zǔ cí: zhǔnbèi、zhuōzi、zì、zìxíngchē、zǒu、zuì、zuótiān、zuǒbian、zuò、zuò. Xiān bǎ Hànzì zhěngtǐ kàn yí biàn, zài ànzhào pīnyīn gēndú. Rúguǒ nǐ yǐjīng rènshi qízhōng jǐ ge cí, jiù shìzhe búyòng tíshì zhíjiē dú chūlái. Dú wán yǐhòu, kànkan nǐ néng bù néng mǎshàng xiǎngqǐ tāmen de dàgài yìsi. Měitiān zuò yìdiǎndiǎn zhèyàng de liànxí, yuèdú sùdù huì mànmàn tígāo.",
+      "meaning": "Bài đọc hôm nay dẫn bạn đi qua nhóm từ: 准备、桌子、字、自行车、走、最、昨天、左边、坐、做. Trước hết hãy nhìn tổng thể Hán tự, sau đó đọc theo pinyin. Nếu đã biết một vài từ, hãy thử đọc ra mà không cần nhìn gợi ý. Đọc xong, xem bạn có thể nhớ lại nghĩa chung của chúng hay không. Những bài tập nhỏ như vậy sẽ giúp tốc độ đọc tăng lên dần dần.",
+      "focusWords": [
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "meaning": "sự chuẩn bị"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "bàn"
+        },
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaning": "chữ"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē",
+          "meaning": "xe đạp"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "meaning": "đi"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaning": "biến thể của 最[zui4]"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaning": "hôm qua"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "meaning": "bên trái"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaning": "họ [Zuo4]"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaning": "làm"
+        }
+      ]
+    }
+  ]
+}

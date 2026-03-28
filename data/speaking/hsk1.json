@@ -1,0 +1,2106 @@
+{
+  "level": "HSK1",
+  "count": 150,
+  "lessons": [
+    {
+      "id": "spk-hsk1-0001",
+      "level": "HSK1",
+      "title": "Shadowing 001 · 爱",
+      "meta": "HSK1 · Bài 1 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “yêu” để luyện nói.",
+      "hanzi": "今天我们用“爱”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “ài” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "爱",
+        "pinyin": "ài",
+        "meaning": "yêu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0002",
+      "level": "HSK1",
+      "title": "Shadowing 002 · 八",
+      "meta": "HSK1 · Bài 2 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “tám”.",
+      "hanzi": "请你跟着我大声读一遍“八”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “bā”.",
+      "focusWord": {
+        "hanzi": "八",
+        "pinyin": "bā",
+        "meaning": "tám"
+      }
+    },
+    {
+      "id": "spk-hsk1-0003",
+      "level": "HSK1",
+      "title": "Shadowing 003 · 爸爸",
+      "meta": "HSK1 · Bài 3 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “cha”.",
+      "hanzi": "学习中文的时候，我会反复记住“爸爸”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “bàba” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "爸爸",
+        "pinyin": "bàba",
+        "meaning": "cha"
+      }
+    },
+    {
+      "id": "spk-hsk1-0004",
+      "level": "HSK1",
+      "title": "Shadowing 004 · 杯子",
+      "meta": "HSK1 · Bài 4 / 150",
+      "vietnamese": "Nếu bạn nói được “cốc”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“杯子”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “bēizi”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "杯子",
+        "pinyin": "bēizi",
+        "meaning": "cốc"
+      }
+    },
+    {
+      "id": "spk-hsk1-0005",
+      "level": "HSK1",
+      "title": "Shadowing 005 · 北京",
+      "meta": "HSK1 · Bài 5 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “Bắc Kinh”.",
+      "hanzi": "先听清楚，再跟读“北京”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “Běijīng” zhège cí.",
+      "focusWord": {
+        "hanzi": "北京",
+        "pinyin": "Běijīng",
+        "meaning": "Bắc Kinh"
+      }
+    },
+    {
+      "id": "spk-hsk1-0006",
+      "level": "HSK1",
+      "title": "Shadowing 006 · 本",
+      "meta": "HSK1 · Bài 6 / 150",
+      "vietnamese": "Đặt từ “gốc” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“本”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “běn” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "本",
+        "pinyin": "běn",
+        "meaning": "gốc"
+      }
+    },
+    {
+      "id": "spk-hsk1-0007",
+      "level": "HSK1",
+      "title": "Shadowing 007 · 不客气",
+      "meta": "HSK1 · Bài 7 / 150",
+      "vietnamese": "Khi nhìn thấy “không có gì”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“不客气”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “bú kèqi” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "不客气",
+        "pinyin": "bú kèqi",
+        "meaning": "không có gì"
+      }
+    },
+    {
+      "id": "spk-hsk1-0008",
+      "level": "HSK1",
+      "title": "Shadowing 008 · 不",
+      "meta": "HSK1 · Bài 8 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “không”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“不”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “bù”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "不",
+        "pinyin": "bù",
+        "meaning": "không"
+      }
+    },
+    {
+      "id": "spk-hsk1-0009",
+      "level": "HSK1",
+      "title": "Shadowing 009 · 菜",
+      "meta": "HSK1 · Bài 9 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “rau (LT:棵[ke1])” để luyện nói.",
+      "hanzi": "今天我们用“菜”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “cài” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "菜",
+        "pinyin": "cài",
+        "meaning": "rau (LT:棵[ke1])"
+      }
+    },
+    {
+      "id": "spk-hsk1-0010",
+      "level": "HSK1",
+      "title": "Shadowing 010 · 茶",
+      "meta": "HSK1 · Bài 10 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “trà”.",
+      "hanzi": "请你跟着我大声读一遍“茶”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “chá”.",
+      "focusWord": {
+        "hanzi": "茶",
+        "pinyin": "chá",
+        "meaning": "trà"
+      }
+    },
+    {
+      "id": "spk-hsk1-0011",
+      "level": "HSK1",
+      "title": "Shadowing 011 · 吃",
+      "meta": "HSK1 · Bài 11 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “ăn”.",
+      "hanzi": "学习中文的时候，我会反复记住“吃”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “chī” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "吃",
+        "pinyin": "chī",
+        "meaning": "ăn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0012",
+      "level": "HSK1",
+      "title": "Shadowing 012 · 出租车",
+      "meta": "HSK1 · Bài 12 / 150",
+      "vietnamese": "Nếu bạn nói được “taxi”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“出租车”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “chūzūchē”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "出租车",
+        "pinyin": "chūzūchē",
+        "meaning": "taxi"
+      }
+    },
+    {
+      "id": "spk-hsk1-0013",
+      "level": "HSK1",
+      "title": "Shadowing 013 · 打电话",
+      "meta": "HSK1 · Bài 13 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “gọi điện thoại”.",
+      "hanzi": "先听清楚，再跟读“打电话”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “dǎ diànhuà” zhège cí.",
+      "focusWord": {
+        "hanzi": "打电话",
+        "pinyin": "dǎ diànhuà",
+        "meaning": "gọi điện thoại"
+      }
+    },
+    {
+      "id": "spk-hsk1-0014",
+      "level": "HSK1",
+      "title": "Shadowing 014 · 大",
+      "meta": "HSK1 · Bài 14 / 150",
+      "vietnamese": "Đặt từ “to” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“大”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “dà” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "大",
+        "pinyin": "dà",
+        "meaning": "to"
+      }
+    },
+    {
+      "id": "spk-hsk1-0015",
+      "level": "HSK1",
+      "title": "Shadowing 015 · 的",
+      "meta": "HSK1 · Bài 15 / 150",
+      "vietnamese": "Khi nhìn thấy “của”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“的”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “de” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "的",
+        "pinyin": "de",
+        "meaning": "của"
+      }
+    },
+    {
+      "id": "spk-hsk1-0016",
+      "level": "HSK1",
+      "title": "Shadowing 016 · 点",
+      "meta": "HSK1 · Bài 16 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “điểm”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“点”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “diǎn”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "点",
+        "pinyin": "diǎn",
+        "meaning": "điểm"
+      }
+    },
+    {
+      "id": "spk-hsk1-0017",
+      "level": "HSK1",
+      "title": "Shadowing 017 · 电脑",
+      "meta": "HSK1 · Bài 17 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “máy tính” để luyện nói.",
+      "hanzi": "今天我们用“电脑”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “diànnǎo” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "电脑",
+        "pinyin": "diànnǎo",
+        "meaning": "máy tính"
+      }
+    },
+    {
+      "id": "spk-hsk1-0018",
+      "level": "HSK1",
+      "title": "Shadowing 018 · 电视",
+      "meta": "HSK1 · Bài 18 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “truyền hình”.",
+      "hanzi": "请你跟着我大声读一遍“电视”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “diànshì”.",
+      "focusWord": {
+        "hanzi": "电视",
+        "pinyin": "diànshì",
+        "meaning": "truyền hình"
+      }
+    },
+    {
+      "id": "spk-hsk1-0019",
+      "level": "HSK1",
+      "title": "Shadowing 019 · 电影",
+      "meta": "HSK1 · Bài 19 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “phim”.",
+      "hanzi": "学习中文的时候，我会反复记住“电影”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “diànyǐng” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "电影",
+        "pinyin": "diànyǐng",
+        "meaning": "phim"
+      }
+    },
+    {
+      "id": "spk-hsk1-0020",
+      "level": "HSK1",
+      "title": "Shadowing 020 · 东西",
+      "meta": "HSK1 · Bài 20 / 150",
+      "vietnamese": "Nếu bạn nói được “đồ vật”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“东西”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “dōngxi”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "东西",
+        "pinyin": "dōngxi",
+        "meaning": "đồ vật"
+      }
+    },
+    {
+      "id": "spk-hsk1-0021",
+      "level": "HSK1",
+      "title": "Shadowing 021 · 都",
+      "meta": "HSK1 · Bài 21 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “tất cả”.",
+      "hanzi": "先听清楚，再跟读“都”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “dōu” zhège cí.",
+      "focusWord": {
+        "hanzi": "都",
+        "pinyin": "dōu",
+        "meaning": "tất cả"
+      }
+    },
+    {
+      "id": "spk-hsk1-0022",
+      "level": "HSK1",
+      "title": "Shadowing 022 · 读",
+      "meta": "HSK1 · Bài 22 / 150",
+      "vietnamese": "Đặt từ “đọc ra” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“读”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “dú” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "读",
+        "pinyin": "dú",
+        "meaning": "đọc ra"
+      }
+    },
+    {
+      "id": "spk-hsk1-0023",
+      "level": "HSK1",
+      "title": "Shadowing 023 · 对不起",
+      "meta": "HSK1 · Bài 23 / 150",
+      "vietnamese": "Khi nhìn thấy “Tôi xin lỗi”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“对不起”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “duìbuqǐ” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "对不起",
+        "pinyin": "duìbuqǐ",
+        "meaning": "Tôi xin lỗi"
+      }
+    },
+    {
+      "id": "spk-hsk1-0024",
+      "level": "HSK1",
+      "title": "Shadowing 024 · 多",
+      "meta": "HSK1 · Bài 24 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “nhiều”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“多”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “duō”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "多",
+        "pinyin": "duō",
+        "meaning": "nhiều"
+      }
+    },
+    {
+      "id": "spk-hsk1-0025",
+      "level": "HSK1",
+      "title": "Shadowing 025 · 多少",
+      "meta": "HSK1 · Bài 25 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “bao nhiêu?” để luyện nói.",
+      "hanzi": "今天我们用“多少”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “duōshao” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "多少",
+        "pinyin": "duōshao",
+        "meaning": "bao nhiêu?"
+      }
+    },
+    {
+      "id": "spk-hsk1-0026",
+      "level": "HSK1",
+      "title": "Shadowing 026 · 儿子",
+      "meta": "HSK1 · Bài 26 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “con trai”.",
+      "hanzi": "请你跟着我大声读一遍“儿子”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “érzi”.",
+      "focusWord": {
+        "hanzi": "儿子",
+        "pinyin": "érzi",
+        "meaning": "con trai"
+      }
+    },
+    {
+      "id": "spk-hsk1-0027",
+      "level": "HSK1",
+      "title": "Shadowing 027 · 二",
+      "meta": "HSK1 · Bài 27 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “hai”.",
+      "hanzi": "学习中文的时候，我会反复记住“二”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “èr” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "二",
+        "pinyin": "èr",
+        "meaning": "hai"
+      }
+    },
+    {
+      "id": "spk-hsk1-0028",
+      "level": "HSK1",
+      "title": "Shadowing 028 · 饭馆",
+      "meta": "HSK1 · Bài 28 / 150",
+      "vietnamese": "Nếu bạn nói được “nhà hàng”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“饭馆”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “fànguǎn”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "饭馆",
+        "pinyin": "fànguǎn",
+        "meaning": "nhà hàng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0029",
+      "level": "HSK1",
+      "title": "Shadowing 029 · 飞机",
+      "meta": "HSK1 · Bài 29 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “máy bay”.",
+      "hanzi": "先听清楚，再跟读“飞机”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “fēijī” zhège cí.",
+      "focusWord": {
+        "hanzi": "飞机",
+        "pinyin": "fēijī",
+        "meaning": "máy bay"
+      }
+    },
+    {
+      "id": "spk-hsk1-0030",
+      "level": "HSK1",
+      "title": "Shadowing 030 · 分钟",
+      "meta": "HSK1 · Bài 30 / 150",
+      "vietnamese": "Đặt từ “phút” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“分钟”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “fēnzhōng” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "分钟",
+        "pinyin": "fēnzhōng",
+        "meaning": "phút"
+      }
+    },
+    {
+      "id": "spk-hsk1-0031",
+      "level": "HSK1",
+      "title": "Shadowing 031 · 高兴",
+      "meta": "HSK1 · Bài 31 / 150",
+      "vietnamese": "Khi nhìn thấy “vui”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“高兴”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “gāoxìng” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "高兴",
+        "pinyin": "gāoxìng",
+        "meaning": "vui"
+      }
+    },
+    {
+      "id": "spk-hsk1-0032",
+      "level": "HSK1",
+      "title": "Shadowing 032 · 个",
+      "meta": "HSK1 · Bài 32 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“个”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “gè”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "个",
+        "pinyin": "gè",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "spk-hsk1-0033",
+      "level": "HSK1",
+      "title": "Shadowing 033 · 工作",
+      "meta": "HSK1 · Bài 33 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “làm việc” để luyện nói.",
+      "hanzi": "今天我们用“工作”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “gōngzuò” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "工作",
+        "pinyin": "gōngzuò",
+        "meaning": "làm việc"
+      }
+    },
+    {
+      "id": "spk-hsk1-0034",
+      "level": "HSK1",
+      "title": "Shadowing 034 · 狗",
+      "meta": "HSK1 · Bài 34 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “chó”.",
+      "hanzi": "请你跟着我大声读一遍“狗”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “gǒu”.",
+      "focusWord": {
+        "hanzi": "狗",
+        "pinyin": "gǒu",
+        "meaning": "chó"
+      }
+    },
+    {
+      "id": "spk-hsk1-0035",
+      "level": "HSK1",
+      "title": "Shadowing 035 · 汉语",
+      "meta": "HSK1 · Bài 35 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “Ngôn ngữ tiếng Trung”.",
+      "hanzi": "学习中文的时候，我会反复记住“汉语”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “Hànyǔ” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "汉语",
+        "pinyin": "Hànyǔ",
+        "meaning": "Ngôn ngữ tiếng Trung"
+      }
+    },
+    {
+      "id": "spk-hsk1-0036",
+      "level": "HSK1",
+      "title": "Shadowing 036 · 好",
+      "meta": "HSK1 · Bài 36 / 150",
+      "vietnamese": "Nếu bạn nói được “tốt”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“好”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “hǎo”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "好",
+        "pinyin": "hǎo",
+        "meaning": "tốt"
+      }
+    },
+    {
+      "id": "spk-hsk1-0037",
+      "level": "HSK1",
+      "title": "Shadowing 037 · 喝",
+      "meta": "HSK1 · Bài 37 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “uống”.",
+      "hanzi": "先听清楚，再跟读“喝”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “hē” zhège cí.",
+      "focusWord": {
+        "hanzi": "喝",
+        "pinyin": "hē",
+        "meaning": "uống"
+      }
+    },
+    {
+      "id": "spk-hsk1-0038",
+      "level": "HSK1",
+      "title": "Shadowing 038 · 和",
+      "meta": "HSK1 · Bài 38 / 150",
+      "vietnamese": "Đặt từ “biến thể cũ của 和[he2]” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“和”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “hé” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "和",
+        "pinyin": "hé",
+        "meaning": "biến thể cũ của 和[he2]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0039",
+      "level": "HSK1",
+      "title": "Shadowing 039 · 很",
+      "meta": "HSK1 · Bài 39 / 150",
+      "vietnamese": "Khi nhìn thấy “”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“很”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “hěn” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "很",
+        "pinyin": "hěn",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "spk-hsk1-0040",
+      "level": "HSK1",
+      "title": "Shadowing 040 · 后面",
+      "meta": "HSK1 · Bài 40 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “phía sau”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“后面”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “hòumiàn”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "后面",
+        "pinyin": "hòumiàn",
+        "meaning": "phía sau"
+      }
+    },
+    {
+      "id": "spk-hsk1-0041",
+      "level": "HSK1",
+      "title": "Shadowing 041 · 回",
+      "meta": "HSK1 · Bài 41 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “xoay vòng” để luyện nói.",
+      "hanzi": "今天我们用“回”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “huí” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "回",
+        "pinyin": "huí",
+        "meaning": "xoay vòng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0042",
+      "level": "HSK1",
+      "title": "Shadowing 042 · 会",
+      "meta": "HSK1 · Bài 42 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “có thể”.",
+      "hanzi": "请你跟着我大声读一遍“会”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “huì”.",
+      "focusWord": {
+        "hanzi": "会",
+        "pinyin": "huì",
+        "meaning": "có thể"
+      }
+    },
+    {
+      "id": "spk-hsk1-0043",
+      "level": "HSK1",
+      "title": "Shadowing 043 · 火车站",
+      "meta": "HSK1 · Bài 43 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “nhà ga”.",
+      "hanzi": "学习中文的时候，我会反复记住“火车站”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “huǒchēzhàn” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "火车站",
+        "pinyin": "huǒchēzhàn",
+        "meaning": "nhà ga"
+      }
+    },
+    {
+      "id": "spk-hsk1-0044",
+      "level": "HSK1",
+      "title": "Shadowing 044 · 几",
+      "meta": "HSK1 · Bài 44 / 150",
+      "vietnamese": "Nếu bạn nói được “bao nhiêu”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“几”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “jǐ”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "几",
+        "pinyin": "jǐ",
+        "meaning": "bao nhiêu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0045",
+      "level": "HSK1",
+      "title": "Shadowing 045 · 家",
+      "meta": "HSK1 · Bài 45 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “dùng trong 傢伙|家伙[jia1 huo5] và 傢俱|家俱[jia1 ju4]”.",
+      "hanzi": "先听清楚，再跟读“家”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “jiā” zhège cí.",
+      "focusWord": {
+        "hanzi": "家",
+        "pinyin": "jiā",
+        "meaning": "dùng trong 傢伙|家伙[jia1 huo5] và 傢俱|家俱[jia1 ju4]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0046",
+      "level": "HSK1",
+      "title": "Shadowing 046 · 叫",
+      "meta": "HSK1 · Bài 46 / 150",
+      "vietnamese": "Đặt từ “kêu” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“叫”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “jiào” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "叫",
+        "pinyin": "jiào",
+        "meaning": "kêu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0047",
+      "level": "HSK1",
+      "title": "Shadowing 047 · 今天",
+      "meta": "HSK1 · Bài 47 / 150",
+      "vietnamese": "Khi nhìn thấy “hôm nay”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“今天”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “jīntiān” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "今天",
+        "pinyin": "jīntiān",
+        "meaning": "hôm nay"
+      }
+    },
+    {
+      "id": "spk-hsk1-0048",
+      "level": "HSK1",
+      "title": "Shadowing 048 · 九",
+      "meta": "HSK1 · Bài 48 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “chín”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“九”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “jiǔ”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "九",
+        "pinyin": "jiǔ",
+        "meaning": "chín"
+      }
+    },
+    {
+      "id": "spk-hsk1-0049",
+      "level": "HSK1",
+      "title": "Shadowing 049 · 开",
+      "meta": "HSK1 · Bài 49 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “mở (ngoại động từ hoặc nội động từ)” để luyện nói.",
+      "hanzi": "今天我们用“开”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “kāi” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "开",
+        "pinyin": "kāi",
+        "meaning": "mở (ngoại động từ hoặc nội động từ)"
+      }
+    },
+    {
+      "id": "spk-hsk1-0050",
+      "level": "HSK1",
+      "title": "Shadowing 050 · 看",
+      "meta": "HSK1 · Bài 50 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “nhìn”.",
+      "hanzi": "请你跟着我大声读一遍“看”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “kàn”.",
+      "focusWord": {
+        "hanzi": "看",
+        "pinyin": "kàn",
+        "meaning": "nhìn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0051",
+      "level": "HSK1",
+      "title": "Shadowing 051 · 看见",
+      "meta": "HSK1 · Bài 51 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “nhìn thấy”.",
+      "hanzi": "学习中文的时候，我会反复记住“看见”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “kànjiàn” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "看见",
+        "pinyin": "kànjiàn",
+        "meaning": "nhìn thấy"
+      }
+    },
+    {
+      "id": "spk-hsk1-0052",
+      "level": "HSK1",
+      "title": "Shadowing 052 · 块",
+      "meta": "HSK1 · Bài 52 / 150",
+      "vietnamese": "Nếu bạn nói được “cục”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“块”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “kuài”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "块",
+        "pinyin": "kuài",
+        "meaning": "cục"
+      }
+    },
+    {
+      "id": "spk-hsk1-0053",
+      "level": "HSK1",
+      "title": "Shadowing 053 · 来",
+      "meta": "HSK1 · Bài 53 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “đến”.",
+      "hanzi": "先听清楚，再跟读“来”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “lái” zhège cí.",
+      "focusWord": {
+        "hanzi": "来",
+        "pinyin": "lái",
+        "meaning": "đến"
+      }
+    },
+    {
+      "id": "spk-hsk1-0054",
+      "level": "HSK1",
+      "title": "Shadowing 054 · 老师",
+      "meta": "HSK1 · Bài 54 / 150",
+      "vietnamese": "Đặt từ “giáo viên” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“老师”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “lǎoshī” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "老师",
+        "pinyin": "lǎoshī",
+        "meaning": "giáo viên"
+      }
+    },
+    {
+      "id": "spk-hsk1-0055",
+      "level": "HSK1",
+      "title": "Shadowing 055 · 了",
+      "meta": "HSK1 · Bài 55 / 150",
+      "vietnamese": "Khi nhìn thấy “”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“了”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “le” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "了",
+        "pinyin": "le",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "spk-hsk1-0056",
+      "level": "HSK1",
+      "title": "Shadowing 056 · 冷",
+      "meta": "HSK1 · Bài 56 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “họ [Leng3]”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“冷”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “lěng”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "冷",
+        "pinyin": "lěng",
+        "meaning": "họ [Leng3]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0057",
+      "level": "HSK1",
+      "title": "Shadowing 057 · 里",
+      "meta": "HSK1 · Bài 57 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “biến thể của 裡|里[li3]” để luyện nói.",
+      "hanzi": "今天我们用“里”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “lǐ” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "里",
+        "pinyin": "lǐ",
+        "meaning": "biến thể của 裡|里[li3]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0058",
+      "level": "HSK1",
+      "title": "Shadowing 058 · 零",
+      "meta": "HSK1 · Bài 58 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “không”.",
+      "hanzi": "请你跟着我大声读一遍“零”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “líng”.",
+      "focusWord": {
+        "hanzi": "零",
+        "pinyin": "líng",
+        "meaning": "không"
+      }
+    },
+    {
+      "id": "spk-hsk1-0059",
+      "level": "HSK1",
+      "title": "Shadowing 059 · 六",
+      "meta": "HSK1 · Bài 59 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “sáu”.",
+      "hanzi": "学习中文的时候，我会反复记住“六”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “liù” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "六",
+        "pinyin": "liù",
+        "meaning": "sáu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0060",
+      "level": "HSK1",
+      "title": "Shadowing 060 · 妈妈",
+      "meta": "HSK1 · Bài 60 / 150",
+      "vietnamese": "Nếu bạn nói được “mẹ”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“妈妈”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “māma”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "妈妈",
+        "pinyin": "māma",
+        "meaning": "mẹ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0061",
+      "level": "HSK1",
+      "title": "Shadowing 061 · 吗",
+      "meta": "HSK1 · Bài 61 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “”.",
+      "hanzi": "先听清楚，再跟读“吗”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “ma” zhège cí.",
+      "focusWord": {
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "meaning": ""
+      }
+    },
+    {
+      "id": "spk-hsk1-0062",
+      "level": "HSK1",
+      "title": "Shadowing 062 · 买",
+      "meta": "HSK1 · Bài 62 / 150",
+      "vietnamese": "Đặt từ “mua” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“买”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “mǎi” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "买",
+        "pinyin": "mǎi",
+        "meaning": "mua"
+      }
+    },
+    {
+      "id": "spk-hsk1-0063",
+      "level": "HSK1",
+      "title": "Shadowing 063 · 猫",
+      "meta": "HSK1 · Bài 63 / 150",
+      "vietnamese": "Khi nhìn thấy “mèo (LT: 隻|只[zhi1])”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“猫”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “māo” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "猫",
+        "pinyin": "māo",
+        "meaning": "mèo (LT: 隻|只[zhi1])"
+      }
+    },
+    {
+      "id": "spk-hsk1-0064",
+      "level": "HSK1",
+      "title": "Shadowing 064 · 没",
+      "meta": "HSK1 · Bài 64 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “chưa”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“没”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “méi”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "没",
+        "pinyin": "méi",
+        "meaning": "chưa"
+      }
+    },
+    {
+      "id": "spk-hsk1-0065",
+      "level": "HSK1",
+      "title": "Shadowing 065 · 没关系",
+      "meta": "HSK1 · Bài 65 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “không sao đâu” để luyện nói.",
+      "hanzi": "今天我们用“没关系”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “méi guānxi” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "没关系",
+        "pinyin": "méi guānxi",
+        "meaning": "không sao đâu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0066",
+      "level": "HSK1",
+      "title": "Shadowing 066 · 米饭",
+      "meta": "HSK1 · Bài 66 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “đã nấu”.",
+      "hanzi": "请你跟着我大声读一遍“米饭”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “mǐfàn”.",
+      "focusWord": {
+        "hanzi": "米饭",
+        "pinyin": "mǐfàn",
+        "meaning": "đã nấu"
+      }
+    },
+    {
+      "id": "spk-hsk1-0067",
+      "level": "HSK1",
+      "title": "Shadowing 067 · 明天",
+      "meta": "HSK1 · Bài 67 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “ngày mai”.",
+      "hanzi": "学习中文的时候，我会反复记住“明天”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “míngtiān” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "明天",
+        "pinyin": "míngtiān",
+        "meaning": "ngày mai"
+      }
+    },
+    {
+      "id": "spk-hsk1-0068",
+      "level": "HSK1",
+      "title": "Shadowing 068 · 名字",
+      "meta": "HSK1 · Bài 68 / 150",
+      "vietnamese": "Nếu bạn nói được “tên (của người hoặc vật)”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“名字”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “míngzi”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "名字",
+        "pinyin": "míngzi",
+        "meaning": "tên (của người hoặc vật)"
+      }
+    },
+    {
+      "id": "spk-hsk1-0069",
+      "level": "HSK1",
+      "title": "Shadowing 069 · 哪（哪儿）",
+      "meta": "HSK1 · Bài 69 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “ở đâu?”.",
+      "hanzi": "先听清楚，再跟读“哪（哪儿）”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “nǎ (nǎr)” zhège cí.",
+      "focusWord": {
+        "hanzi": "哪（哪儿）",
+        "pinyin": "nǎ (nǎr)",
+        "meaning": "ở đâu?"
+      }
+    },
+    {
+      "id": "spk-hsk1-0070",
+      "level": "HSK1",
+      "title": "Shadowing 070 · 那（那儿）",
+      "meta": "HSK1 · Bài 70 / 150",
+      "vietnamese": "Đặt từ “ở đó” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“那（那儿）”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “nà (nàr)” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "那（那儿）",
+        "pinyin": "nà (nàr)",
+        "meaning": "ở đó"
+      }
+    },
+    {
+      "id": "spk-hsk1-0071",
+      "level": "HSK1",
+      "title": "Shadowing 071 · 呢",
+      "meta": "HSK1 · Bài 71 / 150",
+      "vietnamese": "Khi nhìn thấy “trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“呢”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “ne” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "呢",
+        "pinyin": "ne",
+        "meaning": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")"
+      }
+    },
+    {
+      "id": "spk-hsk1-0072",
+      "level": "HSK1",
+      "title": "Shadowing 072 · 能",
+      "meta": "HSK1 · Bài 72 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “họ [Neng2]”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“能”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “néng”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "能",
+        "pinyin": "néng",
+        "meaning": "họ [Neng2]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0073",
+      "level": "HSK1",
+      "title": "Shadowing 073 · 你",
+      "meta": "HSK1 · Bài 73 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “bạn (ngôi thứ hai thông dụng, khác với kính trọng 您[nin2])” để luyện nói.",
+      "hanzi": "今天我们用“你”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “nǐ” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "meaning": "bạn (ngôi thứ hai thông dụng, khác với kính trọng 您[nin2])"
+      }
+    },
+    {
+      "id": "spk-hsk1-0074",
+      "level": "HSK1",
+      "title": "Shadowing 074 · 年",
+      "meta": "HSK1 · Bài 74 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “họ [Nian2]”.",
+      "hanzi": "请你跟着我大声读一遍“年”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “nián”.",
+      "focusWord": {
+        "hanzi": "年",
+        "pinyin": "nián",
+        "meaning": "họ [Nian2]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0075",
+      "level": "HSK1",
+      "title": "Shadowing 075 · 女儿",
+      "meta": "HSK1 · Bài 75 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “con gái”.",
+      "hanzi": "学习中文的时候，我会反复记住“女儿”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “nǚ'ér” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "女儿",
+        "pinyin": "nǚ'ér",
+        "meaning": "con gái"
+      }
+    },
+    {
+      "id": "spk-hsk1-0076",
+      "level": "HSK1",
+      "title": "Shadowing 076 · 朋友",
+      "meta": "HSK1 · Bài 76 / 150",
+      "vietnamese": "Nếu bạn nói được “bạn”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“朋友”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “péngyou”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "朋友",
+        "pinyin": "péngyou",
+        "meaning": "bạn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0077",
+      "level": "HSK1",
+      "title": "Shadowing 077 · 漂亮",
+      "meta": "HSK1 · Bài 77 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “xinh đẹp”.",
+      "hanzi": "先听清楚，再跟读“漂亮”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “piàoliang” zhège cí.",
+      "focusWord": {
+        "hanzi": "漂亮",
+        "pinyin": "piàoliang",
+        "meaning": "xinh đẹp"
+      }
+    },
+    {
+      "id": "spk-hsk1-0078",
+      "level": "HSK1",
+      "title": "Shadowing 078 · 苹果",
+      "meta": "HSK1 · Bài 78 / 150",
+      "vietnamese": "Đặt từ “quả táo” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“苹果”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “píngguǒ” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "苹果",
+        "pinyin": "píngguǒ",
+        "meaning": "quả táo"
+      }
+    },
+    {
+      "id": "spk-hsk1-0079",
+      "level": "HSK1",
+      "title": "Shadowing 079 · 七",
+      "meta": "HSK1 · Bài 79 / 150",
+      "vietnamese": "Khi nhìn thấy “bảy”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“七”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “qī” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "七",
+        "pinyin": "qī",
+        "meaning": "bảy"
+      }
+    },
+    {
+      "id": "spk-hsk1-0080",
+      "level": "HSK1",
+      "title": "Shadowing 080 · 钱",
+      "meta": "HSK1 · Bài 80 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “họ [Qian2]”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“钱”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “qián”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "钱",
+        "pinyin": "qián",
+        "meaning": "họ [Qian2]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0081",
+      "level": "HSK1",
+      "title": "Shadowing 081 · 前面",
+      "meta": "HSK1 · Bài 81 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “phía trước” để luyện nói.",
+      "hanzi": "今天我们用“前面”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “qiánmiàn” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "前面",
+        "pinyin": "qiánmiàn",
+        "meaning": "phía trước"
+      }
+    },
+    {
+      "id": "spk-hsk1-0082",
+      "level": "HSK1",
+      "title": "Shadowing 082 · 请",
+      "meta": "HSK1 · Bài 82 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “mời”.",
+      "hanzi": "请你跟着我大声读一遍“请”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “qǐng”.",
+      "focusWord": {
+        "hanzi": "请",
+        "pinyin": "qǐng",
+        "meaning": "mời"
+      }
+    },
+    {
+      "id": "spk-hsk1-0083",
+      "level": "HSK1",
+      "title": "Shadowing 083 · 去",
+      "meta": "HSK1 · Bài 83 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “đi”.",
+      "hanzi": "学习中文的时候，我会反复记住“去”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “qù” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "去",
+        "pinyin": "qù",
+        "meaning": "đi"
+      }
+    },
+    {
+      "id": "spk-hsk1-0084",
+      "level": "HSK1",
+      "title": "Shadowing 084 · 热",
+      "meta": "HSK1 · Bài 84 / 150",
+      "vietnamese": "Nếu bạn nói được “hâm nóng”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“热”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “rè”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "热",
+        "pinyin": "rè",
+        "meaning": "hâm nóng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0085",
+      "level": "HSK1",
+      "title": "Shadowing 085 · 人",
+      "meta": "HSK1 · Bài 85 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “người”.",
+      "hanzi": "先听清楚，再跟读“人”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “rén” zhège cí.",
+      "focusWord": {
+        "hanzi": "人",
+        "pinyin": "rén",
+        "meaning": "người"
+      }
+    },
+    {
+      "id": "spk-hsk1-0086",
+      "level": "HSK1",
+      "title": "Shadowing 086 · 认识",
+      "meta": "HSK1 · Bài 86 / 150",
+      "vietnamese": "Đặt từ “biết” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“认识”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “rènshi” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "认识",
+        "pinyin": "rènshi",
+        "meaning": "biết"
+      }
+    },
+    {
+      "id": "spk-hsk1-0087",
+      "level": "HSK1",
+      "title": "Shadowing 087 · 日",
+      "meta": "HSK1 · Bài 87 / 150",
+      "vietnamese": "Khi nhìn thấy “viết tắt của 日本[Ri4 ben3], Nhật Bản”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“日”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “rì” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "日",
+        "pinyin": "rì",
+        "meaning": "viết tắt của 日本[Ri4 ben3], Nhật Bản"
+      }
+    },
+    {
+      "id": "spk-hsk1-0088",
+      "level": "HSK1",
+      "title": "Shadowing 088 · 三",
+      "meta": "HSK1 · Bài 88 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “họ [San1]”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“三”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “sān”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "三",
+        "pinyin": "sān",
+        "meaning": "họ [San1]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0089",
+      "level": "HSK1",
+      "title": "Shadowing 089 · 商店",
+      "meta": "HSK1 · Bài 89 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “cửa hàng” để luyện nói.",
+      "hanzi": "今天我们用“商店”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “shāngdiàn” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "商店",
+        "pinyin": "shāngdiàn",
+        "meaning": "cửa hàng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0090",
+      "level": "HSK1",
+      "title": "Shadowing 090 · 上",
+      "meta": "HSK1 · Bài 90 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “trên”.",
+      "hanzi": "请你跟着我大声读一遍“上”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “shàng”.",
+      "focusWord": {
+        "hanzi": "上",
+        "pinyin": "shàng",
+        "meaning": "trên"
+      }
+    },
+    {
+      "id": "spk-hsk1-0091",
+      "level": "HSK1",
+      "title": "Shadowing 091 · 上午",
+      "meta": "HSK1 · Bài 91 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “buổi sáng”.",
+      "hanzi": "学习中文的时候，我会反复记住“上午”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “shàngwǔ” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "上午",
+        "pinyin": "shàngwǔ",
+        "meaning": "buổi sáng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0092",
+      "level": "HSK1",
+      "title": "Shadowing 092 · 少",
+      "meta": "HSK1 · Bài 92 / 150",
+      "vietnamese": "Nếu bạn nói được “ít”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“少”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “shǎo”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "少",
+        "pinyin": "shǎo",
+        "meaning": "ít"
+      }
+    },
+    {
+      "id": "spk-hsk1-0093",
+      "level": "HSK1",
+      "title": "Shadowing 093 · 谁",
+      "meta": "HSK1 · Bài 93 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “ai”.",
+      "hanzi": "先听清楚，再跟读“谁”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “shéi” zhège cí.",
+      "focusWord": {
+        "hanzi": "谁",
+        "pinyin": "shéi",
+        "meaning": "ai"
+      }
+    },
+    {
+      "id": "spk-hsk1-0094",
+      "level": "HSK1",
+      "title": "Shadowing 094 · 什么",
+      "meta": "HSK1 · Bài 94 / 150",
+      "vietnamese": "Đặt từ “gì?” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“什么”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “shénme” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "什么",
+        "pinyin": "shénme",
+        "meaning": "gì?"
+      }
+    },
+    {
+      "id": "spk-hsk1-0095",
+      "level": "HSK1",
+      "title": "Shadowing 095 · 十",
+      "meta": "HSK1 · Bài 95 / 150",
+      "vietnamese": "Khi nhìn thấy “mười”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“十”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “shí” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "十",
+        "pinyin": "shí",
+        "meaning": "mười"
+      }
+    },
+    {
+      "id": "spk-hsk1-0096",
+      "level": "HSK1",
+      "title": "Shadowing 096 · 时候",
+      "meta": "HSK1 · Bài 96 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “thời gian”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“时候”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “shíhou”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "时候",
+        "pinyin": "shíhou",
+        "meaning": "thời gian"
+      }
+    },
+    {
+      "id": "spk-hsk1-0097",
+      "level": "HSK1",
+      "title": "Shadowing 097 · 是",
+      "meta": "HSK1 · Bài 97 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “là (chỉ theo sau bởi danh từ)” để luyện nói.",
+      "hanzi": "今天我们用“是”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “shì” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "是",
+        "pinyin": "shì",
+        "meaning": "là (chỉ theo sau bởi danh từ)"
+      }
+    },
+    {
+      "id": "spk-hsk1-0098",
+      "level": "HSK1",
+      "title": "Shadowing 098 · 书",
+      "meta": "HSK1 · Bài 98 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “viết tắt của 書經|书经[Shu1 jing1]”.",
+      "hanzi": "请你跟着我大声读一遍“书”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “shū”.",
+      "focusWord": {
+        "hanzi": "书",
+        "pinyin": "shū",
+        "meaning": "viết tắt của 書經|书经[Shu1 jing1]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0099",
+      "level": "HSK1",
+      "title": "Shadowing 099 · 水",
+      "meta": "HSK1 · Bài 99 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “họ [Shui3]”.",
+      "hanzi": "学习中文的时候，我会反复记住“水”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “shuǐ” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "水",
+        "pinyin": "shuǐ",
+        "meaning": "họ [Shui3]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0100",
+      "level": "HSK1",
+      "title": "Shadowing 100 · 水果",
+      "meta": "HSK1 · Bài 100 / 150",
+      "vietnamese": "Nếu bạn nói được “trái cây”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“水果”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “shuǐguǒ”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "水果",
+        "pinyin": "shuǐguǒ",
+        "meaning": "trái cây"
+      }
+    },
+    {
+      "id": "spk-hsk1-0101",
+      "level": "HSK1",
+      "title": "Shadowing 101 · 睡觉",
+      "meta": "HSK1 · Bài 101 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “đi ngủ”.",
+      "hanzi": "先听清楚，再跟读“睡觉”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “shuìjiào” zhège cí.",
+      "focusWord": {
+        "hanzi": "睡觉",
+        "pinyin": "shuìjiào",
+        "meaning": "đi ngủ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0102",
+      "level": "HSK1",
+      "title": "Shadowing 102 · 说话",
+      "meta": "HSK1 · Bài 102 / 150",
+      "vietnamese": "Đặt từ “nói” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“说话”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “shuōhuà” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "说话",
+        "pinyin": "shuōhuà",
+        "meaning": "nói"
+      }
+    },
+    {
+      "id": "spk-hsk1-0103",
+      "level": "HSK1",
+      "title": "Shadowing 103 · 四",
+      "meta": "HSK1 · Bài 103 / 150",
+      "vietnamese": "Khi nhìn thấy “bốn”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“四”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “sì” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "四",
+        "pinyin": "sì",
+        "meaning": "bốn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0104",
+      "level": "HSK1",
+      "title": "Shadowing 104 · 岁",
+      "meta": "HSK1 · Bài 104 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “biến thể của 歲|岁[sui4]”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“岁”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “suì”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "岁",
+        "pinyin": "suì",
+        "meaning": "biến thể của 歲|岁[sui4]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0105",
+      "level": "HSK1",
+      "title": "Shadowing 105 · 他",
+      "meta": "HSK1 · Bài 105 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “anh ấy” để luyện nói.",
+      "hanzi": "今天我们用“他”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “tā” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "他",
+        "pinyin": "tā",
+        "meaning": "anh ấy"
+      }
+    },
+    {
+      "id": "spk-hsk1-0106",
+      "level": "HSK1",
+      "title": "Shadowing 106 · 她",
+      "meta": "HSK1 · Bài 106 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “cô ấy”.",
+      "hanzi": "请你跟着我大声读一遍“她”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “tā”.",
+      "focusWord": {
+        "hanzi": "她",
+        "pinyin": "tā",
+        "meaning": "cô ấy"
+      }
+    },
+    {
+      "id": "spk-hsk1-0107",
+      "level": "HSK1",
+      "title": "Shadowing 107 · 太",
+      "meta": "HSK1 · Bài 107 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “cao nhất”.",
+      "hanzi": "学习中文的时候，我会反复记住“太”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “tài” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "太",
+        "pinyin": "tài",
+        "meaning": "cao nhất"
+      }
+    },
+    {
+      "id": "spk-hsk1-0108",
+      "level": "HSK1",
+      "title": "Shadowing 108 · 天气",
+      "meta": "HSK1 · Bài 108 / 150",
+      "vietnamese": "Nếu bạn nói được “thời tiết”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“天气”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “tiānqì”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "天气",
+        "pinyin": "tiānqì",
+        "meaning": "thời tiết"
+      }
+    },
+    {
+      "id": "spk-hsk1-0109",
+      "level": "HSK1",
+      "title": "Shadowing 109 · 听",
+      "meta": "HSK1 · Bài 109 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “nghe”.",
+      "hanzi": "先听清楚，再跟读“听”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “tīng” zhège cí.",
+      "focusWord": {
+        "hanzi": "听",
+        "pinyin": "tīng",
+        "meaning": "nghe"
+      }
+    },
+    {
+      "id": "spk-hsk1-0110",
+      "level": "HSK1",
+      "title": "Shadowing 110 · 同学",
+      "meta": "HSK1 · Bài 110 / 150",
+      "vietnamese": "Đặt từ “học cùng trường” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“同学”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “tóngxué” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "同学",
+        "pinyin": "tóngxué",
+        "meaning": "học cùng trường"
+      }
+    },
+    {
+      "id": "spk-hsk1-0111",
+      "level": "HSK1",
+      "title": "Shadowing 111 · 喂",
+      "meta": "HSK1 · Bài 111 / 150",
+      "vietnamese": "Khi nhìn thấy “này”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“喂”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “wèi” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "喂",
+        "pinyin": "wèi",
+        "meaning": "này"
+      }
+    },
+    {
+      "id": "spk-hsk1-0112",
+      "level": "HSK1",
+      "title": "Shadowing 112 · 我",
+      "meta": "HSK1 · Bài 112 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “tôi”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“我”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “wǒ”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "我",
+        "pinyin": "wǒ",
+        "meaning": "tôi"
+      }
+    },
+    {
+      "id": "spk-hsk1-0113",
+      "level": "HSK1",
+      "title": "Shadowing 113 · 我们",
+      "meta": "HSK1 · Bài 113 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “chúng tôi” để luyện nói.",
+      "hanzi": "今天我们用“我们”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “wǒmen” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "我们",
+        "pinyin": "wǒmen",
+        "meaning": "chúng tôi"
+      }
+    },
+    {
+      "id": "spk-hsk1-0114",
+      "level": "HSK1",
+      "title": "Shadowing 114 · 五",
+      "meta": "HSK1 · Bài 114 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “năm”.",
+      "hanzi": "请你跟着我大声读一遍“五”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “wǔ”.",
+      "focusWord": {
+        "hanzi": "五",
+        "pinyin": "wǔ",
+        "meaning": "năm"
+      }
+    },
+    {
+      "id": "spk-hsk1-0115",
+      "level": "HSK1",
+      "title": "Shadowing 115 · 喜欢",
+      "meta": "HSK1 · Bài 115 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “thích”.",
+      "hanzi": "学习中文的时候，我会反复记住“喜欢”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “xǐhuan” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "喜欢",
+        "pinyin": "xǐhuan",
+        "meaning": "thích"
+      }
+    },
+    {
+      "id": "spk-hsk1-0116",
+      "level": "HSK1",
+      "title": "Shadowing 116 · 下",
+      "meta": "HSK1 · Bài 116 / 150",
+      "vietnamese": "Nếu bạn nói được “xuống”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“下”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “xià”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "下",
+        "pinyin": "xià",
+        "meaning": "xuống"
+      }
+    },
+    {
+      "id": "spk-hsk1-0117",
+      "level": "HSK1",
+      "title": "Shadowing 117 · 下午",
+      "meta": "HSK1 · Bài 117 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “buổi chiều”.",
+      "hanzi": "先听清楚，再跟读“下午”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “xiàwǔ” zhège cí.",
+      "focusWord": {
+        "hanzi": "下午",
+        "pinyin": "xiàwǔ",
+        "meaning": "buổi chiều"
+      }
+    },
+    {
+      "id": "spk-hsk1-0118",
+      "level": "HSK1",
+      "title": "Shadowing 118 · 下雨",
+      "meta": "HSK1 · Bài 118 / 150",
+      "vietnamese": "Đặt từ “trời mưa” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“下雨”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “xià yǔ” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "下雨",
+        "pinyin": "xià yǔ",
+        "meaning": "trời mưa"
+      }
+    },
+    {
+      "id": "spk-hsk1-0119",
+      "level": "HSK1",
+      "title": "Shadowing 119 · 先生",
+      "meta": "HSK1 · Bài 119 / 150",
+      "vietnamese": "Khi nhìn thấy “giáo viên”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“先生”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “xiānsheng” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "先生",
+        "pinyin": "xiānsheng",
+        "meaning": "giáo viên"
+      }
+    },
+    {
+      "id": "spk-hsk1-0120",
+      "level": "HSK1",
+      "title": "Shadowing 120 · 现在",
+      "meta": "HSK1 · Bài 120 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “bây giờ”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“现在”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “xiànzài”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "现在",
+        "pinyin": "xiànzài",
+        "meaning": "bây giờ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0121",
+      "level": "HSK1",
+      "title": "Shadowing 121 · 想",
+      "meta": "HSK1 · Bài 121 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “nghĩ (về)” để luyện nói.",
+      "hanzi": "今天我们用“想”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “xiǎng” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "想",
+        "pinyin": "xiǎng",
+        "meaning": "nghĩ (về)"
+      }
+    },
+    {
+      "id": "spk-hsk1-0122",
+      "level": "HSK1",
+      "title": "Shadowing 122 · 小",
+      "meta": "HSK1 · Bài 122 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “nhỏ”.",
+      "hanzi": "请你跟着我大声读一遍“小”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “xiǎo”.",
+      "focusWord": {
+        "hanzi": "小",
+        "pinyin": "xiǎo",
+        "meaning": "nhỏ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0123",
+      "level": "HSK1",
+      "title": "Shadowing 123 · 小姐",
+      "meta": "HSK1 · Bài 123 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “cô gái”.",
+      "hanzi": "学习中文的时候，我会反复记住“小姐”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “xiǎojiě” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "小姐",
+        "pinyin": "xiǎojiě",
+        "meaning": "cô gái"
+      }
+    },
+    {
+      "id": "spk-hsk1-0124",
+      "level": "HSK1",
+      "title": "Shadowing 124 · 些",
+      "meta": "HSK1 · Bài 124 / 150",
+      "vietnamese": "Nếu bạn nói được “lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“些”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “xiē”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "些",
+        "pinyin": "xiē",
+        "meaning": "lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số"
+      }
+    },
+    {
+      "id": "spk-hsk1-0125",
+      "level": "HSK1",
+      "title": "Shadowing 125 · 写",
+      "meta": "HSK1 · Bài 125 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “viết”.",
+      "hanzi": "先听清楚，再跟读“写”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “xiě” zhège cí.",
+      "focusWord": {
+        "hanzi": "写",
+        "pinyin": "xiě",
+        "meaning": "viết"
+      }
+    },
+    {
+      "id": "spk-hsk1-0126",
+      "level": "HSK1",
+      "title": "Shadowing 126 · 谢谢",
+      "meta": "HSK1 · Bài 126 / 150",
+      "vietnamese": "Đặt từ “cảm ơn” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“谢谢”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “xièxie” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "meaning": "cảm ơn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0127",
+      "level": "HSK1",
+      "title": "Shadowing 127 · 星期",
+      "meta": "HSK1 · Bài 127 / 150",
+      "vietnamese": "Khi nhìn thấy “tuần”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“星期”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “xīngqī” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "星期",
+        "pinyin": "xīngqī",
+        "meaning": "tuần"
+      }
+    },
+    {
+      "id": "spk-hsk1-0128",
+      "level": "HSK1",
+      "title": "Shadowing 128 · 学生",
+      "meta": "HSK1 · Bài 128 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “học sinh”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“学生”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “xuésheng”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "学生",
+        "pinyin": "xuésheng",
+        "meaning": "học sinh"
+      }
+    },
+    {
+      "id": "spk-hsk1-0129",
+      "level": "HSK1",
+      "title": "Shadowing 129 · 学习",
+      "meta": "HSK1 · Bài 129 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “học” để luyện nói.",
+      "hanzi": "今天我们用“学习”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “xuéxí” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "学习",
+        "pinyin": "xuéxí",
+        "meaning": "học"
+      }
+    },
+    {
+      "id": "spk-hsk1-0130",
+      "level": "HSK1",
+      "title": "Shadowing 130 · 学校",
+      "meta": "HSK1 · Bài 130 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “trường học”.",
+      "hanzi": "请你跟着我大声读一遍“学校”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “xuéxiào”.",
+      "focusWord": {
+        "hanzi": "学校",
+        "pinyin": "xuéxiào",
+        "meaning": "trường học"
+      }
+    },
+    {
+      "id": "spk-hsk1-0131",
+      "level": "HSK1",
+      "title": "Shadowing 131 · 一",
+      "meta": "HSK1 · Bài 131 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “một”.",
+      "hanzi": "学习中文的时候，我会反复记住“一”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “yī” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "一",
+        "pinyin": "yī",
+        "meaning": "một"
+      }
+    },
+    {
+      "id": "spk-hsk1-0132",
+      "level": "HSK1",
+      "title": "Shadowing 132 · 衣服",
+      "meta": "HSK1 · Bài 132 / 150",
+      "vietnamese": "Nếu bạn nói được “quần áo”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“衣服”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “yīfu”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "衣服",
+        "pinyin": "yīfu",
+        "meaning": "quần áo"
+      }
+    },
+    {
+      "id": "spk-hsk1-0133",
+      "level": "HSK1",
+      "title": "Shadowing 133 · 医生",
+      "meta": "HSK1 · Bài 133 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “bác sĩ”.",
+      "hanzi": "先听清楚，再跟读“医生”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “yīshēng” zhège cí.",
+      "focusWord": {
+        "hanzi": "医生",
+        "pinyin": "yīshēng",
+        "meaning": "bác sĩ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0134",
+      "level": "HSK1",
+      "title": "Shadowing 134 · 医院",
+      "meta": "HSK1 · Bài 134 / 150",
+      "vietnamese": "Đặt từ “bệnh viện” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“医院”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “yīyuàn” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "医院",
+        "pinyin": "yīyuàn",
+        "meaning": "bệnh viện"
+      }
+    },
+    {
+      "id": "spk-hsk1-0135",
+      "level": "HSK1",
+      "title": "Shadowing 135 · 椅子",
+      "meta": "HSK1 · Bài 135 / 150",
+      "vietnamese": "Khi nhìn thấy “ghế”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“椅子”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “yǐzi” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "椅子",
+        "pinyin": "yǐzi",
+        "meaning": "ghế"
+      }
+    },
+    {
+      "id": "spk-hsk1-0136",
+      "level": "HSK1",
+      "title": "Shadowing 136 · 有",
+      "meta": "HSK1 · Bài 136 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “có”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“有”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “yǒu”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "有",
+        "pinyin": "yǒu",
+        "meaning": "có"
+      }
+    },
+    {
+      "id": "spk-hsk1-0137",
+      "level": "HSK1",
+      "title": "Shadowing 137 · 月",
+      "meta": "HSK1 · Bài 137 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “mặt trăng” để luyện nói.",
+      "hanzi": "今天我们用“月”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “yuè” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "月",
+        "pinyin": "yuè",
+        "meaning": "mặt trăng"
+      }
+    },
+    {
+      "id": "spk-hsk1-0138",
+      "level": "HSK1",
+      "title": "Shadowing 138 · 在",
+      "meta": "HSK1 · Bài 138 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “tồn tại”.",
+      "hanzi": "请你跟着我大声读一遍“在”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “zài”.",
+      "focusWord": {
+        "hanzi": "在",
+        "pinyin": "zài",
+        "meaning": "tồn tại"
+      }
+    },
+    {
+      "id": "spk-hsk1-0139",
+      "level": "HSK1",
+      "title": "Shadowing 139 · 再见",
+      "meta": "HSK1 · Bài 139 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “tạm biệt”.",
+      "hanzi": "学习中文的时候，我会反复记住“再见”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “zàijiàn” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "再见",
+        "pinyin": "zàijiàn",
+        "meaning": "tạm biệt"
+      }
+    },
+    {
+      "id": "spk-hsk1-0140",
+      "level": "HSK1",
+      "title": "Shadowing 140 · 怎么",
+      "meta": "HSK1 · Bài 140 / 150",
+      "vietnamese": "Nếu bạn nói được “như thế nào?”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“怎么”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “zěnme”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "怎么",
+        "pinyin": "zěnme",
+        "meaning": "như thế nào?"
+      }
+    },
+    {
+      "id": "spk-hsk1-0141",
+      "level": "HSK1",
+      "title": "Shadowing 141 · 怎么样",
+      "meta": "HSK1 · Bài 141 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “như thế nào?”.",
+      "hanzi": "先听清楚，再跟读“怎么样”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “zěnmeyàng” zhège cí.",
+      "focusWord": {
+        "hanzi": "怎么样",
+        "pinyin": "zěnmeyàng",
+        "meaning": "như thế nào?"
+      }
+    },
+    {
+      "id": "spk-hsk1-0142",
+      "level": "HSK1",
+      "title": "Shadowing 142 · 这（这儿）",
+      "meta": "HSK1 · Bài 142 / 150",
+      "vietnamese": "Đặt từ “ở đây” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“这（这儿）”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “zhè (zhèr)” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "这（这儿）",
+        "pinyin": "zhè (zhèr)",
+        "meaning": "ở đây"
+      }
+    },
+    {
+      "id": "spk-hsk1-0143",
+      "level": "HSK1",
+      "title": "Shadowing 143 · 中国",
+      "meta": "HSK1 · Bài 143 / 150",
+      "vietnamese": "Khi nhìn thấy “Trung Quốc”, hãy thử mở miệng nói ngay.",
+      "hanzi": "读到“中国”的时候，试着马上开口说出来。",
+      "pinyin": "Dú dào “Zhōngguó” de shíhou, shìzhe mǎshàng kāikǒu shuō chūlái.",
+      "focusWord": {
+        "hanzi": "中国",
+        "pinyin": "Zhōngguó",
+        "meaning": "Trung Quốc"
+      }
+    },
+    {
+      "id": "spk-hsk1-0144",
+      "level": "HSK1",
+      "title": "Shadowing 144 · 中午",
+      "meta": "HSK1 · Bài 144 / 150",
+      "vietnamese": "Biểu đạt trọng tâm hôm nay là “buổi trưa”, hãy nhại lại hai lần.",
+      "hanzi": "今天的重点表达是“中午”，请跟读两遍。",
+      "pinyin": "Jīntiān de zhòngdiǎn biǎodá shì “zhōngwǔ”, qǐng gēndú liǎng biàn.",
+      "focusWord": {
+        "hanzi": "中午",
+        "pinyin": "zhōngwǔ",
+        "meaning": "buổi trưa"
+      }
+    },
+    {
+      "id": "spk-hsk1-0145",
+      "level": "HSK1",
+      "title": "Shadowing 145 · 住",
+      "meta": "HSK1 · Bài 145 / 150",
+      "vietnamese": "Hôm nay chúng ta dùng từ “sống” để luyện nói.",
+      "hanzi": "今天我们用“住”这个词来练习说话。",
+      "pinyin": "Jīntiān wǒmen yòng “zhù” zhège cí lái liànxí shuōhuà.",
+      "focusWord": {
+        "hanzi": "住",
+        "pinyin": "zhù",
+        "meaning": "sống"
+      }
+    },
+    {
+      "id": "spk-hsk1-0146",
+      "level": "HSK1",
+      "title": "Shadowing 146 · 桌子",
+      "meta": "HSK1 · Bài 146 / 150",
+      "vietnamese": "Hãy đọc to một lần theo mình từ “bàn”.",
+      "hanzi": "请你跟着我大声读一遍“桌子”。",
+      "pinyin": "Qǐng nǐ gēnzhe wǒ dàshēng dú yí biàn “zhuōzi”.",
+      "focusWord": {
+        "hanzi": "桌子",
+        "pinyin": "zhuōzi",
+        "meaning": "bàn"
+      }
+    },
+    {
+      "id": "spk-hsk1-0147",
+      "level": "HSK1",
+      "title": "Shadowing 147 · 字",
+      "meta": "HSK1 · Bài 147 / 150",
+      "vietnamese": "Khi học tiếng Trung, tôi sẽ lặp lại nhiều lần cách nói “chữ”.",
+      "hanzi": "学习中文的时候，我会反复记住“字”这个表达。",
+      "pinyin": "Xuéxí Zhōngwén de shíhou, wǒ huì fǎnfù jìzhù “zì” zhège biǎodá.",
+      "focusWord": {
+        "hanzi": "字",
+        "pinyin": "zì",
+        "meaning": "chữ"
+      }
+    },
+    {
+      "id": "spk-hsk1-0148",
+      "level": "HSK1",
+      "title": "Shadowing 148 · 昨天",
+      "meta": "HSK1 · Bài 148 / 150",
+      "vietnamese": "Nếu bạn nói được “hôm qua”, giao tiếp sẽ tự nhiên hơn.",
+      "hanzi": "如果你会说“昨天”，交流会更自然。",
+      "pinyin": "Rúguǒ nǐ huì shuō “zuótiān”, jiāoliú huì gèng zìrán.",
+      "focusWord": {
+        "hanzi": "昨天",
+        "pinyin": "zuótiān",
+        "meaning": "hôm qua"
+      }
+    },
+    {
+      "id": "spk-hsk1-0149",
+      "level": "HSK1",
+      "title": "Shadowing 149 · 坐",
+      "meta": "HSK1 · Bài 149 / 150",
+      "vietnamese": "Hãy nghe rõ trước, rồi nhại lại từ “họ [Zuo4]”.",
+      "hanzi": "先听清楚，再跟读“坐”这个词。",
+      "pinyin": "Xiān tīng qīngchu, zài gēndú “zuò” zhège cí.",
+      "focusWord": {
+        "hanzi": "坐",
+        "pinyin": "zuò",
+        "meaning": "họ [Zuo4]"
+      }
+    },
+    {
+      "id": "spk-hsk1-0150",
+      "level": "HSK1",
+      "title": "Shadowing 150 · 做",
+      "meta": "HSK1 · Bài 150 / 150",
+      "vietnamese": "Đặt từ “làm” vào câu, bạn sẽ nhớ lâu hơn.",
+      "hanzi": "把“做”放进句子里，你会记得更牢。",
+      "pinyin": "Bǎ “zuò” fàng jìn jùzi lǐ, nǐ huì jì de gèng láo.",
+      "focusWord": {
+        "hanzi": "做",
+        "pinyin": "zuò",
+        "meaning": "làm"
+      }
+    }
+  ]
+}
